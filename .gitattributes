@@ -1,3 +1,5 @@
 * text=auto eol=lf
 *.png binary
 *.aup binary
+# O catálogo é conferido byte a byte
+catalogo/** -text
