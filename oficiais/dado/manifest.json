@@ -1,0 +1,24 @@
+{
+  "id": "dado",
+  "nome": {
+    "pt": "Dado",
+    "en": "Dice",
+    "es": "Dado"
+  },
+  "descricao": {
+    "pt": "Joga de 1 a 3 dados de seis faces.",
+    "en": "Rolls 1 to 3 six-sided dice.",
+    "es": "Tira de 1 a 3 dados de seis caras."
+  },
+  "versao": "1.0.0",
+  "aurium_min": "0.0.6",
+  "autor": "Aurium",
+  "permissoes": [],
+  "idiomas": [
+    "pt",
+    "en",
+    "es"
+  ],
+  "memoria_kb": 30,
+  "cor": "#E53935"
+}

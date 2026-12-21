@@ -1,0 +1,6 @@
+saida/
+__pycache__/
+
+# Chaves privadas: nunca no repositório
+*.pem
+*.key
