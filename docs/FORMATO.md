@@ -7,7 +7,7 @@ Um zip **sem compressão** (stored), para o aparelho instalar lendo aos poucos e
 1. `SIGNATURE` (não existe num pacote não assinado)
 2. `ARQUIVOS`
 3. `manifest.json`
-4. os outros arquivos, em ordem alfabética
+4. os outros arquivos, em ordem alfabética, inclusive os de `icones/`
 
 Assim o aparelho confere a assinatura e mostra o que vai instalar antes de gravar qualquer coisa. A mesma entrada gera sempre os mesmos bytes.
 
@@ -48,6 +48,15 @@ Guardando `ARQUIVOS` e `SIGNATURE` junto do app instalado, o sistema pode confer
 | `lang/<idioma>.json` | um para cada idioma do manifesto |
 | `ajuda/<idioma>.txt` | opcional, o manual aberto com Opt + I |
 
+A ferramenta acrescenta ao pacote a pasta `icones/` (não crie a sua), feita a partir do `icon.png`: `36.bin` (área de trabalho e Loja), `20.bin` (listas) e `10.bin` (barra superior). Cada arquivo tem 4 bytes (largura, altura, 0, 0) e, por pixel, a cor em RGB565 (byte alto primeiro) e o alfa.
+
+A pasta `loja/` é a página do app na Loja e **não** entra no pacote:
+
+| Arquivo | Regra |
+|---|---|
+| `loja/<idioma>.txt` | o texto "Sobre", até 600 bytes, um para cada idioma do manifesto |
+| `loja/1.png` a `loja/4.png` | de 1 a 4 fotos da tela, 240×135 |
+
 Caminhos com letras sem acento, números, `_`, `-` e `.`, até 64 caracteres. Até 200 arquivos, de no máximo 4 MB cada.
 
 ### `manifest.json`
@@ -57,6 +66,8 @@ Caminhos com letras sem acento, números, `_`, `-` e `.`, até 64 caracteres. At
 | `id` | `a-z`, `0-9` e `_`, até 23 caracteres; igual ao nome da pasta em `oficiais/` |
 | `nome` | por idioma (`pt`, `en`, `es`), até 27 bytes; inglês obrigatório |
 | `descricao` | por idioma, até 120 bytes; inglês obrigatório |
+| `categoria` | `jogos`, `ferramentas`, `produtividade`, `educacao`, `midia` ou `comunicacao` |
+| `aparelhos` | onde o app roda: `cardputer`, `cardputer_adv` ou os dois |
 | `versao` | `1.2.3` |
 | `aurium_min` | menor versão do Aurium OS que roda o app |
 | `autor` | até 40 bytes |
@@ -71,4 +82,11 @@ Caminhos com letras sem acento, números, `_`, `-` e `.`, até 64 caracteres. At
 
 - `serie`: aumenta 1 a cada catálogo. O aparelho deve recusar uma série menor que a última que viu, para ninguém entregar um catálogo velho.
 - `gerado`: data em UTC.
-- `apps`: para cada app, os dados do manifesto, `origem` (`"oficial"`), `tamanho`, `sha256` e `url` do `.aup`.
+- `midia`: endereço da pasta das imagens.
+- `apps`: para cada app, os dados do manifesto e:
+  - `sobre`: o texto da página, por idioma;
+  - `atualizado`: o dia em que esta versão entrou no catálogo;
+  - `icone` e `prints`: nomes de arquivos em `midia`. O nome é o SHA-256 do conteúdo, então a assinatura do catálogo protege também as imagens. O ícone é o `36.bin`; os prints são JPEG de 240×135 sem subamostragem;
+  - `origem` (`"oficial"`), `tamanho`, `sha256` e `url` do `.aup`.
+
+O catálogo tem no máximo 256 KB.

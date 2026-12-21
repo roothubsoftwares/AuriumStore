@@ -1,0 +1,3 @@
+¿Olvidaste los dados en casa? Tira 1, 2 o 3 dados de seis caras en la pantalla del Cardputer.
+Los dados giran, el total aparece al momento y la app cuenta cuántas veces has tirado.
+Funciona sin internet.

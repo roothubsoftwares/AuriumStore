@@ -10,7 +10,12 @@
     "en": "Rolls 1 to 3 six-sided dice.",
     "es": "Tira de 1 a 3 dados de seis caras."
   },
-  "versao": "1.0.0",
+  "categoria": "jogos",
+  "aparelhos": [
+    "cardputer",
+    "cardputer_adv"
+  ],
+  "versao": "1.0.1",
   "aurium_min": "0.0.6",
   "autor": "Aurium",
   "permissoes": [],

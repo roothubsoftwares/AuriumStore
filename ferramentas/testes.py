@@ -2,6 +2,7 @@
 
 import io
 import json
+import shutil
 import tempfile
 import unittest
 import zipfile
@@ -92,11 +93,38 @@ class Testes(unittest.TestCase):
         self.invalido("nome", nome={"pt": "Dado"})
         self.invalido("permissões desconhecidas", permissoes=["root"])
         self.invalido("memoria_kb", memoria_kb=500)
+        self.invalido("categoria", categoria="outros")
+        self.invalido("aparelhos", aparelhos=[])
+        self.invalido("aparelhos", aparelhos=["iphone"])
         self.invalido("idiomas", idiomas=["en", "fr"])
 
     def test_falta_lang(self):
         with self.assertRaisesRegex(loja.Erro, "falta lang/es.json"):
             loja.validar({n: d for n, d in self.arquivos.items() if n != "lang/es.json"})
+
+    def test_icones(self):
+        with zipfile.ZipFile(io.BytesIO(self.aup)) as z:
+            for lado in loja.ICONES:
+                self.assertEqual(z.getinfo(f"icones/{lado}.bin").file_size, 4 + lado * lado * 3)
+            self.assertFalse([n for n in z.namelist() if n.startswith("loja/")])
+        with self.assertRaisesRegex(loja.Erro, "fora do formato"):
+            loja.validar({**self.arquivos, "icones/36.bin": b"x"})
+
+    def test_vitrine(self):
+        origem = Path(loja.__file__).resolve().parent.parent / "oficiais" / "dado"
+        sobre, prints = loja.ler_vitrine(origem, self.m)
+        self.assertEqual(set(sobre), {"pt", "en", "es"})
+        self.assertTrue(prints and all(p[:2] == b"\xff\xd8" for p in prints))
+        with tempfile.TemporaryDirectory() as t:
+            copia = Path(t) / "dado"
+            shutil.copytree(origem, copia)
+            (copia / "loja" / "9.png").write_bytes(b"x")
+            with self.assertRaisesRegex(loja.Erro, "não sei usar 9.png"):
+                loja.ler_vitrine(copia, self.m)
+            (copia / "loja" / "9.png").unlink()
+            (copia / "loja" / "1.png").write_bytes((copia / "icon.png").read_bytes())
+            with self.assertRaisesRegex(loja.Erro, "240x135"):
+                loja.ler_vitrine(copia, self.m)
 
     def test_quebra_de_linha_do_windows(self):
         with tempfile.TemporaryDirectory() as t:
@@ -117,10 +145,7 @@ class TestesCatalogo(unittest.TestCase):
         origem = loja.RAIZ / "oficiais" / "dado"
         with tempfile.TemporaryDirectory() as t, tempfile.TemporaryDirectory() as fora:
             raiz = Path(t)
-            for rel, d in loja.ler_pasta(origem).items():
-                destino = raiz / "oficiais" / "dado" / rel
-                destino.parent.mkdir(parents=True, exist_ok=True)
-                destino.write_bytes(d)
+            shutil.copytree(origem, raiz / "oficiais" / "dado")
             for d in ("terceiros", "ferramentas", "catalogo"):
                 (raiz / d).mkdir()
             (raiz / "ferramentas" / "chaves_publicas.json").write_text(json.dumps([{"nome": "t", "hex": PUBLICA}]))
@@ -134,9 +159,15 @@ class TestesCatalogo(unittest.TestCase):
                     mock.patch("builtins.print"):
                 loja.cmd_catalogo(args)
                 loja.cmd_conferir(mock.Mock(arquivo=str(gerado)))
-                publicado.write_bytes(gerado.read_bytes())
+                app = json.loads(gerado.read_bytes())["apps"][0]
+                for nome in [app["icone"], *app["prints"]]:
+                    d = (raiz / "saida" / "catalogo" / "midia" / nome).read_bytes()
+                    self.assertEqual(nome.split(".")[0], loja.sha256(d))
+                app["atualizado"] = "2020-01-01"  # a data só muda com a versão
+                publicado.write_bytes(json.dumps({"serie": 1, "apps": [app]}).encode())
                 loja.cmd_catalogo(args)  # nada mudou: aceita, com a série seguinte
                 self.assertEqual(json.loads(gerado.read_bytes())["serie"], 2)
+                self.assertEqual(json.loads(gerado.read_bytes())["apps"][0]["atualizado"], "2020-01-01")
                 lua = raiz / "oficiais" / "dado" / "main.lua"
                 lua.write_bytes(lua.read_bytes() + b"\n-- mudou\n")
                 with self.assertRaisesRegex(loja.Erro, "Aumente a versão"):

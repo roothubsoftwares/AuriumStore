@@ -2,7 +2,7 @@ Tira de 1 a 3 dados de seis caras.
 
 Teclas
 Enter: tira los dados. Giran un momento y el total aparece abajo.
-Fn + , y Fn + / (flechas izquierda y derecha): cambian cuántos dados hay en la mesa, de 1 a 3.
+Las teclas , y / (flechas izquierda y derecha): cambian cuántos dados hay en la mesa, de 1 a 3.
 
 El marcador
 Total es la suma de la última tirada. Tiradas cuenta cuántas veces has tirado desde que instalaste la app; se guarda aunque apagues el aparato.

@@ -2,7 +2,7 @@ Joga de 1 a 3 dados de seis faces.
 
 Teclas
 Enter: joga os dados. Eles giram por um instante e o total aparece embaixo.
-Fn + , e Fn + / (setas esquerda e direita): mudam quantos dados ficam na mesa, de 1 a 3.
+As teclas , e / (setas esquerda e direita): mudam quantos dados ficam na mesa, de 1 a 3.
 
 O placar
 Total é a soma dos dados da última jogada. Jogadas conta quantas vezes você jogou desde que instalou o app; esse número fica guardado mesmo depois de desligar.

@@ -1,0 +1,3 @@
+Esqueceu o dado em casa? Jogue 1, 2 ou 3 dados de seis faces na tela do Cardputer.
+Os dados giram, o total aparece na hora e o app conta quantas vezes você já jogou.
+Funciona sem internet.

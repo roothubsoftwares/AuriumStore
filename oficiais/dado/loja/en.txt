@@ -1,0 +1,3 @@
+Left the dice at home? Roll 1, 2 or 3 six-sided dice on the Cardputer screen.
+The dice spin, the total shows right away and the app counts how many times you have rolled.
+Works offline.

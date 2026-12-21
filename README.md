@@ -2,7 +2,7 @@
 
 A loja de apps do **Aurium OS**, o sistema para o M5Stack Cardputer. Aqui ficam o código dos apps oficiais, as fichas dos apps de terceiros e a ferramenta que gera os pacotes.
 
-> **Em construção.** O Aurium OS ainda não tem versão pública, e o instalador e o app Loja ainda não existem no aparelho. Por enquanto os pacotes são assinados com uma **chave de teste**.
+> **Em construção.** O Aurium OS ainda não tem versão pública. Por enquanto os pacotes são assinados com uma **chave de teste**.
 
 ## O que tem aqui
 
@@ -10,7 +10,7 @@ A loja de apps do **Aurium OS**, o sistema para o M5Stack Cardputer. Aqui ficam 
 |---|---|
 | `oficiais/` | código dos apps oficiais, uma pasta por app |
 | `terceiros/` | uma ficha por app de terceiros, com o link do código e o commit exato |
-| `catalogo/` | o catálogo publicado e assinado, que o aparelho lê (vazio até a primeira publicação) |
+| `catalogo/` | o catálogo publicado e assinado, com os ícones e os prints, que o aparelho lê |
 | `ferramentas/` | `loja.py`, que confere, empacota e assina, e os testes |
 | `docs/` | [formato do pacote e do catálogo](docs/FORMATO.md) |
 

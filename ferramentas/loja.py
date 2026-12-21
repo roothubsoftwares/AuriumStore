@@ -24,11 +24,17 @@ from pathlib import Path
 RAIZ = Path(__file__).resolve().parent.parent
 SAIDA = RAIZ / "saida"
 PUBLICADO = RAIZ / "catalogo" / "catalogo.json"
+MIDIA = "https://raw.githubusercontent.com/roothubsoftwares/AuriumStore/main/catalogo/midia"
 DOWNLOADS = "https://github.com/roothubsoftwares/AuriumStore/releases/download"
 
 FORMATO = 1
 PERMISSOES = {"net", "sd", "docs", "audio", "mic", "bt", "ir"}
 IDIOMAS = ("pt", "en", "es")
+CATEGORIAS = ("jogos", "ferramentas", "produtividade", "educacao", "midia", "comunicacao")
+APARELHOS = ("cardputer", "cardputer_adv")
+VITRINE = "loja/"  # textos e prints da página do app: vão para o catálogo, não para o pacote
+MAX_SOBRE, MAX_PRINTS, MAX_CATALOGO = 600, 4, 256 * 1024
+ICONES = (36, 20, 10)  # área de trabalho, listas e barra superior
 MAX_ID, MAX_NOME, MAX_VERSAO = 23, 27, 15  # bytes que cabem nos campos do firmware
 MAX_DESCRICAO = 120
 MAX_MEMORIA_KB = 120
@@ -61,8 +67,8 @@ def ler_json(dados, onde):
 # ---------------------------------------------------------------- validação
 
 
-def ler_pasta(pasta):
-    """Todos os arquivos do app: {caminho com barras: conteúdo}."""
+def ler_tudo(pasta):
+    """Todos os arquivos da pasta: {caminho com barras: conteúdo}."""
     if not pasta.is_dir():
         raise Erro(f"{pasta}: a pasta não existe")
     arquivos = {}
@@ -78,6 +84,74 @@ def ler_pasta(pasta):
                 dados = dados.replace(b"\r\n", b"\n")
             arquivos[rel] = dados
     return arquivos
+
+
+def ler_pasta(pasta):
+    """Os arquivos do app, sem a vitrine da loja."""
+    arquivos = {n: d for n, d in ler_tudo(pasta).items() if not n.startswith(VITRINE)}
+    if any(n.lower().startswith("icones/") for n in arquivos):
+        raise Erro("a pasta icones/ é gerada pela ferramenta a partir do icon.png: apague a sua")
+    return arquivos
+
+
+def ler_vitrine(pasta, m):
+    """A página do app na loja: ({idioma: sobre}, [prints em JPEG])."""
+    v = {n[len(VITRINE):]: d for n, d in ler_tudo(pasta).items() if n.startswith(VITRINE)}
+    sobre, prints = {}, []
+    for i in m["idiomas"]:
+        if f"{i}.txt" not in v:
+            raise Erro(f"falta {VITRINE}{i}.txt, o texto da página do app")
+        texto = v.pop(f"{i}.txt").decode("utf-8").strip()
+        if not 0 < len(texto.encode("utf-8")) <= MAX_SOBRE or not texto.replace("\n", "").isprintable():
+            raise Erro(f"{VITRINE}{i}.txt: de 1 a {MAX_SOBRE} bytes de texto")
+        sobre[i] = texto
+    while f"{len(prints) + 1}.png" in v:
+        prints.append(gerar_print(v.pop(f"{len(prints) + 1}.png"), f"{VITRINE}{len(prints) + 1}.png"))
+    if v:
+        raise Erro(f"{VITRINE}: não sei usar {', '.join(sorted(v))} (os prints são 1.png, 2.png...)")
+    if not 1 <= len(prints) <= MAX_PRINTS:
+        raise Erro(f"{VITRINE}: de 1 a {MAX_PRINTS} prints")
+    return sobre, prints
+
+
+# ----------------------------------------------------------------- imagens
+
+
+def abrir_imagem(dados, tamanho, onde):
+    from PIL import Image
+
+    try:
+        img = Image.open(io.BytesIO(dados), formats=["PNG"])
+        if img.size != tamanho:
+            raise Erro(f"{onde}: precisa ter {tamanho[0]}x{tamanho[1]}")
+        return img.convert("RGBA")
+    except (OSError, SyntaxError, ValueError) as e:
+        raise Erro(f"{onde}: imagem inválida ({e})")
+
+
+def gerar_print(dados, onde):
+    """A foto da tela em JPEG sem subamostragem, que o aparelho desenha gastando pouca RAM."""
+    saida = io.BytesIO()
+    abrir_imagem(dados, (240, 135), onde).convert("RGB").save(saida, "JPEG", quality=92, subsampling=0)
+    return saida.getvalue()
+
+
+def gerar_icone(img, lado):
+    """O formato do firmware (ui/icone_alfa.h): largura, altura, 0, 0 e, por pixel, RGB565 + alfa."""
+    from PIL import Image
+
+    img = img.convert("RGBa").resize((lado, lado), Image.LANCZOS).convert("RGBA")
+    saida = bytearray([lado, lado, 0, 0])
+    b = img.tobytes()
+    for i in range(0, len(b), 4):
+        v = ((b[i] >> 3) << 11) | ((b[i + 1] >> 2) << 5) | (b[i + 2] >> 3)
+        saida += bytes([v >> 8, v & 0xFF, b[i + 3]])
+    return bytes(saida)
+
+
+def com_icones(arquivos):
+    img = abrir_imagem(arquivos["icon.png"], (144, 144), "icon.png")
+    return {**arquivos, **{f"icones/{t}.bin": gerar_icone(img, t) for t in ICONES}}
 
 
 def validar(arquivos):
@@ -134,6 +208,11 @@ def validar(arquivos):
     exigir(type(mem) is int and 0 < mem <= MAX_MEMORIA_KB, f"memoria_kb: de 1 a {MAX_MEMORIA_KB}")
     exigir(isinstance(m.get("cor"), str) and re.fullmatch(r"#[0-9A-Fa-f]{6}", m["cor"]), "cor: use #RRGGBB")
 
+    exigir(m.get("categoria") in CATEGORIAS, f"categoria: uma destas: {', '.join(CATEGORIAS)}")
+    ap = m.get("aparelhos")
+    exigir(isinstance(ap, list) and ap and all(a in APARELHOS for a in ap) and len(set(ap)) == len(ap),
+           f"aparelhos: lista com {' ou '.join(APARELHOS)}")
+
     idiomas = m.get("idiomas")
     if isinstance(idiomas, list) and "en" in idiomas and all(i in IDIOMAS for i in idiomas):
         for i in idiomas:
@@ -157,6 +236,12 @@ def validar(arquivos):
     png = arquivos["icon.png"]
     exigir(png[:8] == b"\x89PNG\r\n\x1a\n" and len(png) > 24 and struct.unpack(">II", png[16:24]) == (144, 144),
            "icon.png: precisa ser um PNG de 144x144")
+
+    for nome, dados in arquivos.items():
+        if nome.startswith("icones/"):
+            lado = next((t for t in ICONES if nome == f"icones/{t}.bin"), None)
+            exigir(lado and len(dados) == 4 + lado * lado * 3 and dados[:4] == bytes([lado, lado, 0, 0]),
+                   f"{nome}: ícone fora do formato")
 
     if erros:
         raise Erro("; ".join(erros))
@@ -224,6 +309,7 @@ def conferir_assinatura(sig, dados, tipo):
 
 def montar(arquivos, manifesto, chave):
     """Os bytes do .aup. A mesma entrada gera sempre os mesmos bytes."""
+    arquivos = com_icones(arquivos)
     lista = "".join(f"{sha256(d)} {len(d)} {n}\n" for n, d in sorted(arquivos.items())).encode("ascii")
     entradas = []
     if chave:
@@ -298,6 +384,7 @@ def apps_oficiais():
 def cmd_validar(a):
     for pasta in [Path(p) for p in a.pastas] or apps_oficiais():
         m = validar(ler_pasta(pasta))
+        ler_vitrine(pasta, m)
         print(f"ok: {m['id']} {m['versao']}")
 
 
@@ -317,7 +404,14 @@ def cmd_catalogo(a):
     antes = {x["id"]: x for x in anterior["apps"]}
 
     chave = carregar_chave(a.chave)
-    apps = []
+    agora = datetime.now(timezone.utc)
+    apps, midia = [], {}
+
+    def guardar(dados, extensao):  # o nome é o hash: um arquivo publicado nunca muda
+        nome = f"{sha256(dados)}.{extensao}"
+        midia[nome] = dados
+        return nome
+
     for pasta in apps_oficiais():
         m, dados = gravar_pacote(pasta, chave)
         velho = antes.get(m["id"])
@@ -326,8 +420,13 @@ def cmd_catalogo(a):
                 raise Erro(f"{m['id']}: a versão {m['versao']} é menor que a publicada ({velho['versao']})")
             if m["versao"] == velho["versao"] and sha256(dados) != velho["sha256"]:
                 raise Erro(f"{m['id']}: o pacote mudou, mas a versão continua {m['versao']}. Aumente a versão")
+        sobre, prints = ler_vitrine(pasta, m)
+        data = velho["atualizado"] if velho and velho["versao"] == m["versao"] else agora.strftime("%Y-%m-%d")
+        icone = com_icones(ler_pasta(pasta))[f"icones/{ICONES[0]}.bin"]
         apps.append({
-            "id": m["id"], "nome": m["nome"], "descricao": m["descricao"], "versao": m["versao"],
+            "id": m["id"], "nome": m["nome"], "descricao": m["descricao"], "sobre": sobre, "versao": m["versao"],
+            "atualizado": data, "categoria": m["categoria"], "aparelhos": m["aparelhos"],
+            "icone": guardar(icone, "bin"), "prints": [guardar(p, "jpg") for p in prints],
             "aurium_min": m["aurium_min"], "autor": m["autor"], "origem": "oficial",
             "permissoes": m["permissoes"], "memoria_kb": m["memoria_kb"], "cor": m["cor"],
             "tamanho": len(dados), "sha256": sha256(dados),
@@ -336,11 +435,15 @@ def cmd_catalogo(a):
 
     serie = anterior["serie"] + 1
     catalogo = {"formato": FORMATO, "serie": serie,
-                "gerado": datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"), "apps": apps}
+                "gerado": agora.strftime("%Y-%m-%dT%H:%M:%SZ"), "midia": MIDIA, "apps": apps}
     dados = json.dumps(catalogo, ensure_ascii=False, separators=(",", ":")).encode("utf-8")
+    if len(dados) > MAX_CATALOGO:
+        raise Erro(f"o catálogo passou de {MAX_CATALOGO // 1024} KB, o máximo que o aparelho aceita")
     sig = assinar(chave, "catalogo", "catalogo.json", str(serie), dados)
     destino = SAIDA / "catalogo"
-    destino.mkdir(parents=True, exist_ok=True)
+    (destino / "midia").mkdir(parents=True, exist_ok=True)
+    for nome, d in midia.items():
+        (destino / "midia" / nome).write_bytes(d)
     (destino / "catalogo.json").write_bytes(dados)
     (destino / "catalogo.json.sig").write_bytes(sig)
     print(f"saida/catalogo/catalogo.json  série {serie}, {len(apps)} app(s), {len(dados)} bytes")
