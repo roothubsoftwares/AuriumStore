@@ -1,0 +1,29 @@
+{
+  "id": "raptor",
+  "nome": {
+    "pt": "Raptor",
+    "en": "Raptor",
+    "es": "Raptor"
+  },
+  "descricao": {
+    "pt": "Suba o rio com um caça, atire e não fique sem combustível.",
+    "en": "Fly a jet up the river, shoot and don't run out of fuel.",
+    "es": "Sube el río con un caza, dispara y no te quedes sin combustible."
+  },
+  "categoria": "jogos",
+  "aparelhos": [
+    "cardputer",
+    "cardputer_adv"
+  ],
+  "versao": "1.0.0",
+  "aurium_min": "0.0.7",
+  "autor": "Aurium",
+  "permissoes": [],
+  "idiomas": [
+    "pt",
+    "en",
+    "es"
+  ],
+  "memoria_kb": 80,
+  "cor": "#1766A6"
+}

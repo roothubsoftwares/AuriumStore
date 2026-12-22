@@ -1,0 +1,18 @@
+Pilote um caça rio acima. O jogo fica mais rápido a cada setor.
+
+Teclas
+, e / (setas esquerda e direita): movem o caça. Segure para continuar.
+; e . (setas para cima e para baixo): aceleram e freiam.
+Espaço: atira. Segure para atirar sem parar.
+P, Esc ou Tab: pausa.
+
+Combustível
+A barra do meio mostra quanto resta. Passe por cima dos tambores amarelos para abastecer: quanto mais devagar, mais entra.
+
+Pontos
+Lancha 30, drone 60, jato 100, comporta 500. A cada 10.000 pontos você ganha uma vida.
+
+Setores
+Uma comporta fecha o rio no fim de cada setor e só cai com 3 tiros. Quem perde uma vida volta para o começo do setor.
+
+Encostar na margem, numa ilha ou em qualquer inimigo derruba o caça. O recorde fica guardado.

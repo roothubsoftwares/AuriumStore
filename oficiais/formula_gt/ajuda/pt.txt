@@ -1,0 +1,20 @@
+Ultrapasse a quantidade de carros pedida em cada etapa antes de o tempo acabar.
+
+Teclas
+, e / (setas esquerda e direita): viram o carro. Segure para continuar.
+; (seta para cima): acelera até 300 km/h. Sem ela, o carro anda sozinho a 255 km/h.
+. (seta para baixo) ou Espaço: freia.
+P, Esc ou Tab: pausa.
+
+Etapas
+Você tem 90 segundos. O painel mostra quantos carros faltam. Se você andar muito devagar, eles passam de volta e a conta aumenta.
+Cada etapa pede mais carros, e mais deles trocam de pista na sua frente.
+
+Pontos
+Cada carro vale 10. Cada segundo que sobra no fim da etapa vale 5.
+
+Clima
+Sol, neve, entardecer, noite, neblina e amanhecer. Na neve o carro vira menos. De noite você vê só as lanternas dos carros distantes. Na neblina eles aparecem de repente.
+
+Cuidado
+Nas curvas o carro é jogado para fora. Na grama ele perde velocidade. O recorde fica guardado.

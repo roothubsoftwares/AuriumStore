@@ -1,0 +1,29 @@
+{
+  "id": "formula_gt",
+  "nome": {
+    "pt": "Fórmula GT",
+    "en": "Formula GT",
+    "es": "Fórmula GT"
+  },
+  "descricao": {
+    "pt": "Ultrapasse todos antes de o tempo acabar.",
+    "en": "Overtake everyone before time runs out.",
+    "es": "Adelanta a todos antes de que acabe el tiempo."
+  },
+  "categoria": "jogos",
+  "aparelhos": [
+    "cardputer",
+    "cardputer_adv"
+  ],
+  "versao": "1.0.0",
+  "aurium_min": "0.0.7",
+  "autor": "Aurium",
+  "permissoes": [],
+  "idiomas": [
+    "pt",
+    "en",
+    "es"
+  ],
+  "memoria_kb": 80,
+  "cor": "#E32636"
+}

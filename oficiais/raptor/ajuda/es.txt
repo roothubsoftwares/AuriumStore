@@ -1,0 +1,18 @@
+Pilota un caza río arriba. El juego es más rápido en cada zona.
+
+Teclas
+, y / (flechas izquierda y derecha): mueven el caza. Mantén pulsado para seguir.
+; y . (flechas arriba y abajo): aceleran y frenan.
+Espacio: dispara. Mantén pulsado para disparar sin parar.
+P, Esc o Tab: pausa.
+
+Combustible
+La barra del medio muestra cuánto queda. Pasa por encima de los barriles amarillos para repostar: cuanto más despacio, más entra.
+
+Puntos
+Lancha 30, dron 60, jet 100, compuerta 500. Cada 10.000 puntos ganas una vida.
+
+Zonas
+Una compuerta cierra el río al final de cada zona y cae con 3 disparos. Si pierdes una vida, vuelves al comienzo de la zona.
+
+Tocar la orilla, una isla o cualquier enemigo derriba el caza. El récord se guarda.

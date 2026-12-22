@@ -1,0 +1,3 @@
+Acelera en la carretera, toma las curvas y adelanta a todos los coches de la etapa antes de que acabe el tiempo.
+El clima cambia durante la carrera: sol, nieve, noche y niebla.
+Cada etapa pide más coches. El récord se guarda. Funciona sin internet.

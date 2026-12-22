@@ -1,0 +1,20 @@
+Overtake the number of cars asked for in each stage before time runs out.
+
+Keys
+, and / (left and right arrows): steer. Hold to keep turning.
+; (up arrow): speeds up to 300 km/h. Without it, the car cruises at 255 km/h.
+. (down arrow) or Space: brakes.
+P, Esc or Tab: pause.
+
+Stages
+You have 90 seconds. The panel shows how many cars are left to pass. If you go too slowly, they pass you back and the count goes up.
+Each stage asks for more cars, and more of them change lanes in front of you.
+
+Points
+Each car is worth 10. Each second left at the end of the stage is worth 5.
+
+Weather
+Sun, snow, dusk, night, fog and dawn. In snow the car turns less. At night you only see the tail lights of distant cars. In fog they show up suddenly.
+
+Careful
+In bends the car is pushed outwards. On the grass it slows down. Your best score is saved.

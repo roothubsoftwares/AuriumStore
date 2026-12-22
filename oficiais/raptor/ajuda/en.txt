@@ -1,0 +1,18 @@
+Fly a jet up the river. The game gets faster with every zone.
+
+Keys
+, and / (left and right arrows): move the jet. Hold to keep moving.
+; and . (up and down arrows): speed up and slow down.
+Space: shoots. Hold to keep shooting.
+P, Esc or Tab: pause.
+
+Fuel
+The bar in the middle shows what is left. Fly over the yellow barrels to refuel: the slower you go, the more you get.
+
+Points
+Boat 30, drone 60, jet 100, gate 500. You get an extra life every 10,000 points.
+
+Zones
+A gate blocks the river at the end of each zone and takes 3 shots. If you lose a life, you go back to the start of the zone.
+
+Touching the bank, an island or any enemy brings the jet down. Your best score is saved.

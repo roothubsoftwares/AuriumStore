@@ -1,0 +1,20 @@
+Adelanta la cantidad de coches que pide cada etapa antes de que acabe el tiempo.
+
+Teclas
+, y / (flechas izquierda y derecha): giran el coche. Mantén pulsado para seguir.
+; (flecha arriba): acelera hasta 300 km/h. Sin ella, el coche va solo a 255 km/h.
+. (flecha abajo) o Espacio: frena.
+P, Esc o Tab: pausa.
+
+Etapas
+Tienes 90 segundos. El panel muestra cuántos coches faltan. Si vas muy despacio, te vuelven a pasar y la cuenta sube.
+Cada etapa pide más coches, y más de ellos cambian de carril delante de ti.
+
+Puntos
+Cada coche vale 10. Cada segundo que sobra al final de la etapa vale 5.
+
+Clima
+Sol, nieve, atardecer, noche, niebla y amanecer. En la nieve el coche gira menos. De noche solo ves las luces de los coches lejanos. En la niebla aparecen de repente.
+
+Cuidado
+En las curvas el coche se va hacia fuera. En la hierba pierde velocidad. El récord se guarda.
