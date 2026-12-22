@@ -1,0 +1,15 @@
+{
+  "comecar": "Enter para empezar",
+  "teclas": ", / mueven · ; gira · Espacio suelta",
+  "recorde": "Récord",
+  "pontos": "Puntos",
+  "linhas": "Líneas",
+  "nivel": "Nivel",
+  "proxima": "Próxima",
+  "pausa": "Pausa",
+  "continuar": "Enter continúa",
+  "sair": "Esc sale del juego",
+  "fim": "Fin del juego",
+  "novo_recorde": "¡Nuevo récord!",
+  "de_novo": "Enter juega de nuevo"
+}

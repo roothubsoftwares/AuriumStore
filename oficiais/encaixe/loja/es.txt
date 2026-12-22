@@ -1,0 +1,3 @@
+Caen piezas de vidrio en una vidriera de 11 columnas. Gíralas, encájalas y completa las líneas antes de que se llene.
+Además de las piezas de 4 partes, hay dos de 3 que cambian la estrategia.
+La velocidad sube cada 8 líneas. El récord se guarda. Funciona sin internet.

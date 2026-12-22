@@ -1,0 +1,29 @@
+{
+  "id": "pipoca",
+  "nome": {
+    "pt": "Pipoca",
+    "en": "Popcorn",
+    "es": "Palomitas"
+  },
+  "descricao": {
+    "pt": "Estoure pipoca e limpe a despensa dos bichos.",
+    "en": "Pop corn and clear the pantry of critters.",
+    "es": "Haz palomitas y limpia la despensa de bichos."
+  },
+  "categoria": "jogos",
+  "aparelhos": [
+    "cardputer",
+    "cardputer_adv"
+  ],
+  "versao": "1.0.0",
+  "aurium_min": "0.0.7",
+  "autor": "Aurium",
+  "permissoes": [],
+  "idiomas": [
+    "pt",
+    "en",
+    "es"
+  ],
+  "memoria_kb": 90,
+  "cor": "#E23B3B"
+}

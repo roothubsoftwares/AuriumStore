@@ -1,0 +1,3 @@
+Peças de vidro caem num vitral de 11 colunas. Gire, encaixe e complete as linhas antes que ele encha.
+Além das peças de 4 pedaços, há duas de 3 que mudam a estratégia.
+A velocidade sobe a cada 8 linhas. O recorde fica guardado. Funciona sem internet.

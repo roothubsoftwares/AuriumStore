@@ -1,0 +1,14 @@
+Eres un robot aspirador. Limpia todo el polvo de la casa sin que te atrapen los gatos.
+
+Teclas
+Las flechas ; . , / cambian la dirección. El robot sigue solo hasta una pared. Pulsa antes de la esquina: gira en cuanto puede.
+P, Esc o Tab: pausa.
+
+Batería
+Las 4 baterías verdes activan el turbo unos segundos. Mientras dura, los gatos se ponen azules y huyen: tócalos para mandarlos a su cama. El primero vale 100, y cada uno después vale el doble.
+
+Puntos
+Polvo 5, batería 25, ovillo de lana 200. El ovillo aparece cuando la mitad de la casa está limpia y desaparece en 9 segundos. Cada 5.000 puntos ganas una vida.
+
+La casa
+Hay un paso entre el lado izquierdo y el derecho. Cada fase tiene una casa distinta, gatos más rápidos y un turbo más corto. El récord se guarda.

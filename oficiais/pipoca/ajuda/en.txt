@@ -1,0 +1,20 @@
+You are the cook. The pantry is full of critters: put popcorn pans on the floor and get away before they burst.
+
+Keys
+The arrows ; . , / walk. Hold to keep walking.
+Space: puts down a pan.
+P, Esc or Tab: pause.
+
+Pans
+Each pan bursts in a cross after 2 seconds. The burst breaks boxes, hits critters and also you. Pillars stop it, and a pan that gets hit bursts too.
+
+Inside the boxes
+Pan: one more at the same time, up to 5.
+Salt shaker: a longer burst, up to 6 squares.
+Sneaker: you walk faster.
+Door: the way out. It blinks when there are no critters left.
+
+Critters
+Mouse 100 points, ant 200 and wasp 400. The ant runs after you. The wasp shows up on level 4 and flies over boxes.
+
+If you lose a life, the level starts again and you keep your ingredients. Your best score is saved.

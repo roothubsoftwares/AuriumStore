@@ -1,0 +1,14 @@
+You are a robot vacuum. Clean up all the dust in the house before the cats catch you.
+
+Keys
+The arrows ; . , / change direction. The robot keeps going until it meets a wall. Press before the corner: it turns as soon as it can.
+P, Esc or Tab: pause.
+
+Battery
+The 4 green batteries turn on turbo for a few seconds. While it lasts, the cats turn blue and run away: touch them to send them to bed. The first is worth 100, and each one after it is worth double.
+
+Points
+Dust 5, battery 25, ball of yarn 200. The yarn shows up when half the house is clean and is gone in 9 seconds. You get an extra life every 5,000 points.
+
+The house
+There is a passage between the left and right sides. Each level has a different house, faster cats and a shorter turbo. Your best score is saved.

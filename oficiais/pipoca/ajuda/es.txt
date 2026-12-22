@@ -1,0 +1,20 @@
+Eres el cocinero. La despensa está llena de bichos: pon ollas de palomitas en el suelo y aléjate antes de que estallen.
+
+Teclas
+Las flechas ; . , / andan. Mantén pulsado para seguir.
+Espacio: pone una olla.
+P, Esc o Tab: pausa.
+
+Ollas
+Cada olla estalla en cruz después de 2 segundos. El estallido rompe cajas, alcanza a los bichos y también a ti. Los pilares lo detienen, y una olla alcanzada estalla también.
+
+Dentro de las cajas
+Olla: una más a la vez, hasta 5.
+Salero: un estallido más largo, hasta 6 casillas.
+Zapatilla: andas más rápido.
+Puerta: la salida. Parpadea cuando no queda ningún bicho.
+
+Bichos
+Ratón 100 puntos, hormiga 200 y avispa 400. La hormiga corre detrás de ti. La avispa aparece en la fase 4 y vuela sobre las cajas.
+
+Si pierdes una vida, la fase empieza de nuevo y conservas los ingredientes. El récord se guarda.

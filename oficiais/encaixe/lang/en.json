@@ -1,0 +1,15 @@
+{
+  "comecar": "Press Enter to start",
+  "teclas": ", / move · ; turns · Space drops",
+  "recorde": "Best",
+  "pontos": "Points",
+  "linhas": "Lines",
+  "nivel": "Level",
+  "proxima": "Next",
+  "pausa": "Paused",
+  "continuar": "Enter continues",
+  "sair": "Esc quits the game",
+  "fim": "Game over",
+  "novo_recorde": "New record!",
+  "de_novo": "Enter plays again"
+}

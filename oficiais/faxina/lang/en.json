@@ -1,0 +1,16 @@
+{
+  "comecar": "Press Enter to start",
+  "teclas": "; . , / move the robot",
+  "recorde": "Best",
+  "pontos": "points",
+  "fase": "Level",
+  "pronto": "Clean the whole house!",
+  "dica": "Stay away from the cats",
+  "limpou": "All clean!",
+  "pausa": "Paused",
+  "continuar": "Enter continues",
+  "sair": "Esc quits the game",
+  "fim": "Game over",
+  "novo_recorde": "New record!",
+  "de_novo": "Enter plays again"
+}

@@ -1,0 +1,16 @@
+Glass pieces fall into the window. Complete a whole line and it disappears.
+
+Keys
+, and / (left and right arrows): move the piece. Hold to keep moving.
+; (up arrow): turns it. Z turns it the other way.
+. (down arrow): falls faster.
+Space: drops the piece at once.
+P, Esc or Tab: pause.
+
+The window
+It has 11 columns and 16 lines. Besides the 4-part pieces, two 3-part ones also fall. The small dots show where the piece will land.
+
+Points
+1 line is worth 50, 2 are worth 150, 3 are worth 350 and 4 are worth 700, times the level. Every 8 lines the level goes up and the pieces fall faster.
+
+Your best score is saved. Opt + H keeps the game as it is.

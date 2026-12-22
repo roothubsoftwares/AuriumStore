@@ -1,0 +1,29 @@
+{
+  "id": "faxina",
+  "nome": {
+    "pt": "Faxina",
+    "en": "Clean Sweep",
+    "es": "Limpieza"
+  },
+  "descricao": {
+    "pt": "Um robô aspirador contra os gatos da casa.",
+    "en": "A robot vacuum against the house cats.",
+    "es": "Un robot aspirador contra los gatos de la casa."
+  },
+  "categoria": "jogos",
+  "aparelhos": [
+    "cardputer",
+    "cardputer_adv"
+  ],
+  "versao": "1.0.0",
+  "aurium_min": "0.0.7",
+  "autor": "Aurium",
+  "permissoes": [],
+  "idiomas": [
+    "pt",
+    "en",
+    "es"
+  ],
+  "memoria_kb": 90,
+  "cor": "#C89B6A"
+}

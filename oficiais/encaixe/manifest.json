@@ -1,0 +1,29 @@
+{
+  "id": "encaixe",
+  "nome": {
+    "pt": "Encaixe",
+    "en": "Glass Fit",
+    "es": "Encaje"
+  },
+  "descricao": {
+    "pt": "Encaixe as peças de vidro e complete as linhas.",
+    "en": "Fit the glass pieces and complete the lines.",
+    "es": "Encaja las piezas de vidrio y completa las líneas."
+  },
+  "categoria": "jogos",
+  "aparelhos": [
+    "cardputer",
+    "cardputer_adv"
+  ],
+  "versao": "1.0.0",
+  "aurium_min": "0.0.7",
+  "autor": "Aurium",
+  "permissoes": [],
+  "idiomas": [
+    "pt",
+    "en",
+    "es"
+  ],
+  "memoria_kb": 90,
+  "cor": "#2EC4B6"
+}

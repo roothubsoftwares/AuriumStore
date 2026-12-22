@@ -1,0 +1,20 @@
+Você é o cozinheiro. A despensa encheu de bichos: ponha panelas de pipoca no chão e saia de perto antes que estourem.
+
+Teclas
+As setas ; . , / andam. Segure para continuar.
+Espaço: põe uma panela.
+P, Esc ou Tab: pausa.
+
+Panelas
+Cada panela estoura em cruz depois de 2 segundos. O estouro quebra caixas, acerta bichos e também você. As pilastras seguram o estouro, e uma panela atingida estoura junto.
+
+Dentro das caixas
+Panela: uma a mais ao mesmo tempo, até 5.
+Saleiro: estouro mais comprido, até 6 casas.
+Tênis: você anda mais rápido.
+Porta: a saída. Ela pisca quando não sobra nenhum bicho.
+
+Bichos
+Rato 100 pontos, formiga 200 e vespa 400. A formiga corre atrás de você. A vespa aparece na fase 4 e voa por cima das caixas.
+
+Se você perder uma vida, a fase recomeça e os ingredientes ficam com você. O recorde fica guardado.

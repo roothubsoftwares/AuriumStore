@@ -1,0 +1,14 @@
+Você é um robô aspirador. Limpe toda a poeira da casa sem deixar os gatos pegarem você.
+
+Teclas
+As setas ; . , / mudam a direção. O robô segue sozinho até uma parede. Aperte antes da curva: ele vira assim que der.
+P, Esc ou Tab: pausa.
+
+Bateria
+As 4 baterias verdes ligam o turbo por alguns segundos. Enquanto ele dura, os gatos ficam azuis e fogem: encoste neles para mandá-los para a caminha. O primeiro vale 100, e cada um depois dele vale o dobro.
+
+Pontos
+Poeira 5, bateria 25, novelo de lã 200. O novelo aparece quando metade da casa está limpa e some em 9 segundos. A cada 5.000 pontos você ganha uma vida.
+
+A casa
+Há uma passagem entre o lado esquerdo e o direito. Cada fase tem uma casa diferente, gatos mais rápidos e turbo mais curto. O recorde fica guardado.

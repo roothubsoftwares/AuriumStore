@@ -1,0 +1,16 @@
+{
+  "comecar": "Enter para empezar",
+  "teclas": "; . , / mueven el robot",
+  "recorde": "Récord",
+  "pontos": "puntos",
+  "fase": "Fase",
+  "pronto": "¡Limpia toda la casa!",
+  "dica": "Huye de los gatos",
+  "limpou": "¡Casa limpia!",
+  "pausa": "Pausa",
+  "continuar": "Enter continúa",
+  "sair": "Esc sale del juego",
+  "fim": "Fin del juego",
+  "novo_recorde": "¡Nuevo récord!",
+  "de_novo": "Enter juega de nuevo"
+}

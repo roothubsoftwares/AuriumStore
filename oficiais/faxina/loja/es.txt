@@ -1,0 +1,3 @@
+Un robot aspirador tiene que limpiar la casa, pero los gatos no lo dejan.
+Aspira todo el polvo, toma las baterías para activar el turbo y haz correr a los gatos.
+Cada fase tiene una casa distinta. El récord se guarda. Funciona sin internet.

@@ -1,0 +1,16 @@
+Caen piezas de vidrio en la vidriera. Completa una línea entera y desaparece.
+
+Teclas
+, y / (flechas izquierda y derecha): mueven la pieza. Mantén pulsado para seguir.
+; (flecha arriba): gira. Z gira hacia el otro lado.
+. (flecha abajo): baja más rápido.
+Espacio: suelta la pieza de una vez.
+P, Esc o Tab: pausa.
+
+La vidriera
+Tiene 11 columnas y 16 líneas. Además de las piezas de 4 partes, caen dos de 3. Los puntitos muestran dónde va a parar la pieza.
+
+Puntos
+1 línea vale 50, 2 valen 150, 3 valen 350 y 4 valen 700, por el nivel. Cada 8 líneas sube el nivel y las piezas caen más rápido.
+
+El récord se guarda. Opt + H guarda la partida como está.
