@@ -1,9 +1,17 @@
 -- O controle em uso: as teclas de cada aparelho, a lista de botões e o ar-condicionado.
 local A = ...
-local codigo, perto, modo_frio, enviar_codigo, apertar, primeiro = A.codigo, A.perto, A.modo_frio, A.enviar_codigo, A.apertar, A.primeiro
-local abrir, cortar, escrever, seta, titulo, tecla = A.abrir, A.cortar, A.escrever, A.seta, A.titulo, A.tecla
-local rolagem, topo, nome_botao, gravar, ir_para, andar = A.rolagem, A.topo, A.nome_botao, A.gravar, A.ir_para, A.andar
-local C, LINHA, TRILHO, NADA = A.C, A.LINHA, A.TRILHO, A.NADA
+local cortar, escrever, seta, titulo, tecla, rolagem = A.cortar, A.escrever, A.seta, A.titulo, A.tecla, A.rolagem
+local topo, gravar, ir_para, andar, C, LINHA = A.topo, A.gravar, A.ir_para, A.andar, A.C, A.LINHA
+local TRILHO = A.TRILHO
+A.sinal = A.sinal or A.programa("sinal")
+local S = A.sinal
+local abrir, codigo, perto, modo_frio, enviar_codigo, apertar = S.abrir, S.codigo, S.perto, S.modo_frio, S.enviar_codigo, S.apertar
+local primeiro = S.primeiro
+local NADA = 0xFFFF
+
+local function nome_botao(n)
+  return L["b_" .. n] or n
+end
 
 -- ==== As teclas de cada tipo ===============================================================
 

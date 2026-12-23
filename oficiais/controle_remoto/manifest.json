@@ -15,8 +15,8 @@
     "cardputer",
     "cardputer_adv"
   ],
-  "versao": "1.0.1",
-  "aurium_min": "0.0.9",
+  "versao": "1.0.2",
+  "aurium_min": "0.0.10",
   "autor": "Aurium",
   "permissoes": [
     "ir"
