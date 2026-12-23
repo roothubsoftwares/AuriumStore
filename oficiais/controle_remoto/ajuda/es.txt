@@ -1,0 +1,20 @@
+Convierte el Cardputer en un mando a distancia de TV, aire acondicionado, ventilador, box, DVD y proyector, por infrarrojos. No usa internet.
+
+AÑADIR UN MANDO
+Elige Añadir, el aparato y la marca (basta con escribir el comienzo del nombre). Di si está encendido o apagado y apunta la parte de arriba del Cardputer hacia él, a unos 3 metros como mucho.
+Enter envía un código. ¿No pasó nada? Enter otra vez envía el siguiente. Cuando el aparato responda, pulsa F. Si te pasaste, la flecha izquierda vuelve uno.
+A veces la app pide una prueba más, con otro botón, para encontrar el mando correcto. Después solo ponle un nombre y guarda.
+
+USAR
+Las teclas del Cardputer son los botones, como muestra la pantalla. Lo que aparece apagado no existe en ese mando.
+Flechas y Enter: moverse y confirmar. - y +: volumen. [ y ]: canal. V: volver. Tab: todos los botones.
+En el aire acondicionado, las flechas cambian la temperatura, M el modo, V el viento, O la oscilación, y Enter enciende y apaga.
+Esc vuelve a la lista de mandos.
+
+RENOMBRAR O ELIMINAR
+En la lista, mantén pulsado Enter en el mando.
+
+¿NO FUNCIONÓ?
+Acércate y apunta bien. Algunos aparatos usan Bluetooth o Wi-Fi en el mando, no infrarrojos: esos no responden. El Cardputer solo envía: no copia un mando que ya tienes.
+
+Códigos: Flipper-IRDB (CC0) y SmartIR (MIT, Copyright (c) 2019 Vassilis Panos).

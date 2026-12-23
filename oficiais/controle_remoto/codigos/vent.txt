@@ -1,0 +1,86 @@
+*	33333	1592
+Acoolir	34925	12
+AlohaBreeze	34937	16
+Amazon	34953	16
+Ansio	34969	16
+Anslut	34985	16
+Atomberg	35001	9
+Bell+Howell	35010	10
+Better Homes and Gardens	35020	10
+Big Ass Fans	35030	18
+Bionaire	35048	27
+Black and Decker	35075	10
+Brandson	35085	36
+Bush	35121	18
+Cascade	35139	18
+Cecotec	35157	18
+ComfortZone	35175	18
+Consul	35193	18
+Costco	35211	18
+Co Tech	35229	18
+Daewoo	35247	18
+Deka	35265	10
+Dimplex	35275	18
+Domo	35293	36
+Dreo	35329	54
+Dyson	35383	337
+EasyHome	35720	11
+Eton	35731	20
+Fakir	35751	40
+Fust	35791	20
+Hatari	35811	20
+Hitachi	35831	11
+Holmes	35842	20
+Homezest	35862	20
+Honeywell	35882	120
+Igenix	36002	11
+iLukodu	36013	20
+KDK	36033	20
+Kinzo	36053	20
+Klarstein	36073	20
+KOENIC	36093	60
+Lasko	36153	78
+LeaderPro	36231	40
+MainStays	36271	11
+MaxxAir	36282	11
+Meaco	36293	20
+Mistral	36313	20
+Mitsubishi	36333	20
+Mycarbon	36353	20
+OmniBreeze	36373	20
+oneConcept	36393	20
+Orbrgozo	36413	20
+Orion	36433	11
+Ozeri	36444	20
+Pelonis	36464	11
+Platinum	36475	11
+ProBreeze	36486	20
+Profi Care	36506	20
+Quads	36526	20
+Rowenta	36546	90
+Senko	36636	20
+ServilleClassics	36656	20
+Seville Classics	36676	60
+Shami	36736	11
+Shark	36747	11
+Shinic	36758	20
+Siguro	36778	20
+Silver Crest	36798	40
+Solida	36838	20
+Solis	36858	11
+Somela	36869	20
+Sonnenkoenig	36889	20
+Stadler Form	36909	20
+Taotronics	36929	40
+Taurus	36969	20
+TCP	36989	20
+TECHNIC	37009	20
+Tefal	37029	20
+Toshiba	37049	20
+Ufesa	37069	20
+Utilitech	37089	20
+U-Ultty	37109	11
+Vitek	37120	40
+Vornado	37160	50
+Woozoo	37210	40
+Xpelair	37250	20

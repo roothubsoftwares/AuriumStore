@@ -1,0 +1,20 @@
+Turns the Cardputer into an infrared remote for TVs, air conditioners, fans, boxes, DVD players and projectors. No internet needed.
+
+ADD A REMOTE
+Choose Add, the device and the brand (just type the start of its name). Say whether it is on or off and point the top of the Cardputer at it, up to about 3 meters away.
+Enter sends a code. Nothing happened? Enter again sends the next one. When the device responds, press W. If you went too far, the left arrow goes back one.
+Sometimes the app asks for one more test with another button, to find the right remote. Then just name it and save.
+
+USE IT
+The Cardputer keys are the buttons, as the screen shows. Greyed out buttons don't exist on that remote.
+Arrows and Enter: move and confirm. - and +: volume. [ and ]: channel. V: back. Tab: all buttons.
+On an air conditioner, the arrows change the temperature, M the mode, V the fan, O the swing, and Enter turns it on and off.
+Esc goes back to the list of remotes.
+
+RENAME OR DELETE
+On the list, hold Enter on the remote.
+
+NOT WORKING?
+Get closer and point straight at it. Some devices use Bluetooth or Wi-Fi remotes instead of infrared: those won't respond. The Cardputer only sends: it can't copy a remote you already have.
+
+Codes: Flipper-IRDB (CC0) and SmartIR (MIT, Copyright (c) 2019 Vassilis Panos).

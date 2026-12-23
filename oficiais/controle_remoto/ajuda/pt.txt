@@ -1,0 +1,20 @@
+Transforma o Cardputer num controle remoto de TV, ar-condicionado, ventilador, box, DVD e projetor, por infravermelho. Não usa internet.
+
+ADICIONAR UM CONTROLE
+Escolha Adicionar, o aparelho e a marca (é só digitar o começo do nome). Diga se ele está ligado ou desligado e aponte a parte de cima do Cardputer para ele, a até uns 3 metros.
+Enter manda um código. Não aconteceu nada? Enter de novo manda o próximo. Quando o aparelho responder, aperte F. Se você passou do ponto, a seta para a esquerda volta um.
+Às vezes o app pede mais um teste, com outro botão, para achar o controle certo. Depois é só dar um nome e salvar.
+
+USAR
+As teclas do Cardputer são os botões, como a tela mostra. O que aparece apagado não existe naquele controle.
+Setas e Enter: andar e confirmar. - e +: volume. [ e ]: canal. V: voltar. Tab: todos os botões.
+No ar-condicionado, as setas mudam a temperatura, M o modo, V o vento, O o oscilar, e Enter liga e desliga.
+Esc volta para a lista de controles.
+
+RENOMEAR OU EXCLUIR
+Na lista, segure o Enter no controle.
+
+NÃO FUNCIONOU?
+Chegue mais perto e aponte bem. Alguns aparelhos usam Bluetooth ou Wi-Fi no controle, e não infravermelho: esses não respondem. O Cardputer só envia: ele não copia um controle que você já tem.
+
+Códigos: Flipper-IRDB (CC0) e SmartIR (MIT, Copyright (c) 2019 Vassilis Panos).

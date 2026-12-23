@@ -1,0 +1,27 @@
+*	40430	781
+Bose	41211	12
+Brandt	41223	9
+GPX	41232	18
+Insignia	41250	20
+JVC	41270	20
+LG	41290	58
+Magnavox	41348	46
+Marantz	41394	40
+NAD	41434	20
+Oppo	41454	20
+Panasonic	41474	52
+Philips	41526	90
+Pioneer	41616	72
+Prinz	41688	22
+S2 Digital	41710	11
+Samsung	41721	64
+Sanyo	41785	20
+Sharp	41805	22
+Soniq	41827	20
+Sony	41847	76
+Strato	41923	22
+Sylvania	41945	20
+Toshiba	41965	60
+Unknown Brand	42025	31
+Vizio	42056	20
+Yamaha	42076	20

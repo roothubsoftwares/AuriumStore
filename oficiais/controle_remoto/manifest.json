@@ -1,0 +1,31 @@
+{
+  "id": "controle_remoto",
+  "nome": {
+    "pt": "Controle remoto",
+    "en": "Remote Control",
+    "es": "Mando a distancia"
+  },
+  "descricao": {
+    "pt": "Controle universal para TV, ar, ventilador, box, DVD e projetor.",
+    "en": "Universal remote for TV, AC, fan, box, DVD and projector.",
+    "es": "Mando universal para TV, aire, ventilador, box, DVD y proyector."
+  },
+  "categoria": "ferramentas",
+  "aparelhos": [
+    "cardputer",
+    "cardputer_adv"
+  ],
+  "versao": "1.0.0",
+  "aurium_min": "0.0.8",
+  "autor": "Aurium",
+  "permissoes": [
+    "ir"
+  ],
+  "idiomas": [
+    "pt",
+    "en",
+    "es"
+  ],
+  "memoria_kb": 100,
+  "cor": "#455A64"
+}
