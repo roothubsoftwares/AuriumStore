@@ -88,5 +88,9 @@ Caminhos com letras sem acento, números, `_`, `-` e `.`, até 64 caracteres. At
   - `atualizado`: o dia em que esta versão entrou no catálogo;
   - `icone` e `prints`: nomes de arquivos em `midia`. O nome é o SHA-256 do conteúdo, então a assinatura do catálogo protege também as imagens. O ícone é o `36.bin`; os prints são JPEG de 240×135 sem subamostragem;
   - `origem` (`"oficial"`), `tamanho`, `sha256` e `url` do `.aup`.
+  - `downloads`: quantas vezes o app foi baixado, somando as versões (contagem do GitHub na hora de gerar o catálogo). Os apps vêm do mais baixado para o menos.
+- `destaques`: os banners, na ordem: `app` (o id) e `imagem`. Vêm de `destaques/` (`ordem.json` e `<id>.png`, 216×36).
+- `temas`: os papéis de parede, um tema por tela da Loja (até 16): `nome` por idioma e `papeis`, de 1 a 6, cada um com `id`, `nome`, `imagem` (miniatura de 68×38, feita pela ferramenta) e `arquivo` (`.raw`: só os pixels, 240×135, 64.800 bytes). Vêm de `papeis/papeis.json` e `papeis/<pasta>/<id>.png`.
+- `destaques` e `temas` ficam sempre depois de `apps`. Os `.bin` deles têm: largura, altura, 0, 0 e, por pixel, RGB565 com o byte alto primeiro.
 
 O catálogo tem no máximo 256 KB.

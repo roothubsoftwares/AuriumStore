@@ -148,6 +148,10 @@ class TestesCatalogo(unittest.TestCase):
             shutil.copytree(origem, raiz / "oficiais" / "dado")
             for d in ("terceiros", "ferramentas", "catalogo"):
                 (raiz / d).mkdir()
+            for d in ("destaques", "papeis"):
+                shutil.copytree(loja.RAIZ / d, raiz / d)
+            (raiz / "destaques" / "ordem.json").write_text('{"apps": ["dado"]}')
+            shutil.copy(raiz / "destaques" / "pipoca.png", raiz / "destaques" / "dado.png")
             (raiz / "ferramentas" / "chaves_publicas.json").write_text(json.dumps([{"nome": "t", "hex": PUBLICA}]))
             pem = Path(fora) / "t.pem"
             pem.write_bytes(CHAVE.private_bytes(serialization.Encoding.PEM, serialization.PrivateFormat.PKCS8,
@@ -156,10 +160,17 @@ class TestesCatalogo(unittest.TestCase):
             publicado = raiz / "catalogo" / "catalogo.json"
             gerado = raiz / "saida" / "catalogo" / "catalogo.json"
             with mock.patch.multiple(loja, RAIZ=raiz, SAIDA=raiz / "saida", PUBLICADO=publicado), \
-                    mock.patch("builtins.print"):
+                    mock.patch("builtins.print"), mock.patch.object(loja, "contar_downloads", return_value={"dado": 7}):
                 loja.cmd_catalogo(args)
                 loja.cmd_conferir(mock.Mock(arquivo=str(gerado)))
-                app = json.loads(gerado.read_bytes())["apps"][0]
+                novo = json.loads(gerado.read_bytes())
+                app = novo["apps"][0]
+                self.assertEqual(app["downloads"], 7)
+                for x, tamanho in ((novo["destaques"][0], loja.BANNER), (novo["temas"][0]["papeis"][0], loja.MINIATURA)):
+                    d = (raiz / "saida" / "catalogo" / "midia" / x["imagem"]).read_bytes()
+                    self.assertEqual((d[0], d[1], len(d)), (*tamanho, 4 + tamanho[0] * tamanho[1] * 2))
+                arquivo = raiz / "saida" / "catalogo" / "midia" / novo["temas"][0]["papeis"][0]["arquivo"]
+                self.assertEqual(arquivo.stat().st_size, 240 * 135 * 2)
                 for nome in [app["icone"], *app["prints"]]:
                     d = (raiz / "saida" / "catalogo" / "midia" / nome).read_bytes()
                     self.assertEqual(nome.split(".")[0], loja.sha256(d))

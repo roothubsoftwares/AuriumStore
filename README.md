@@ -10,6 +10,8 @@ A loja de apps do **Aurium OS**, o sistema para o M5Stack Cardputer. Aqui ficam 
 |---|---|
 | `oficiais/` | código dos apps oficiais, uma pasta por app |
 | `terceiros/` | uma ficha por app de terceiros, com o link do código e o commit exato |
+| `destaques/` | os banners do alto da Loja (`<id>.png`, 216×36) e a ordem deles |
+| `papeis/` | os papéis de parede, por tema (240×135), desenhados por código no projeto |
 | `catalogo/` | o catálogo publicado e assinado, com os ícones e os prints, que o aparelho lê |
 | `ferramentas/` | `loja.py`, que confere, empacota e assina, e os testes |
 | `docs/` | [formato do pacote e do catálogo](docs/FORMATO.md) |

@@ -1,0 +1,52 @@
+{
+  "temas": [
+    {"pasta": "nuvens", "nome": {"pt": "Nuvens", "en": "Clouds", "es": "Nubes"}, "papeis": [
+      {"id": "algodao", "nome": {"pt": "Algodão", "en": "Cotton", "es": "Algodón"}},
+      {"id": "rosado", "nome": {"pt": "Céu rosado", "en": "Pink sky", "es": "Cielo rosado"}},
+      {"id": "mar_de_nuvens", "nome": {"pt": "Mar de nuvens", "en": "Sea of clouds", "es": "Mar de nubes"}},
+      {"id": "luar", "nome": {"pt": "Luar", "en": "Moonlight", "es": "Luz de luna"}},
+      {"id": "tempestade", "nome": {"pt": "Tempestade", "en": "Storm", "es": "Tormenta"}},
+      {"id": "baloes", "nome": {"pt": "Balões", "en": "Balloons", "es": "Globos"}}
+    ]},
+    {"pasta": "mar", "nome": {"pt": "Mar", "en": "Sea", "es": "Mar"}, "papeis": [
+      {"id": "praia", "nome": {"pt": "Praia", "en": "Beach", "es": "Playa"}},
+      {"id": "poente", "nome": {"pt": "Poente", "en": "Sundown", "es": "Poniente"}},
+      {"id": "veleiro", "nome": {"pt": "Veleiro", "en": "Sailboat", "es": "Velero"}},
+      {"id": "onda", "nome": {"pt": "Onda", "en": "Wave", "es": "Ola"}},
+      {"id": "farol", "nome": {"pt": "Farol", "en": "Lighthouse", "es": "Faro"}},
+      {"id": "fundo_do_mar", "nome": {"pt": "Fundo do mar", "en": "Under the sea", "es": "Fondo del mar"}}
+    ]},
+    {"pasta": "montanhas", "nome": {"pt": "Montanhas", "en": "Mountains", "es": "Montañas"}, "papeis": [
+      {"id": "alvorada", "nome": {"pt": "Alvorada", "en": "Dawn", "es": "Alborada"}},
+      {"id": "dia", "nome": {"pt": "Dia", "en": "Day", "es": "Día"}},
+      {"id": "dourado", "nome": {"pt": "Pôr do sol", "en": "Sunset", "es": "Atardecer"}},
+      {"id": "noite", "nome": {"pt": "Noite", "en": "Night", "es": "Noche"}},
+      {"id": "nevoa", "nome": {"pt": "Névoa", "en": "Mist", "es": "Niebla"}},
+      {"id": "aurora", "nome": {"pt": "Aurora", "en": "Aurora", "es": "Aurora"}}
+    ]},
+    {"pasta": "floresta", "nome": {"pt": "Floresta", "en": "Forest", "es": "Bosque"}, "papeis": [
+      {"id": "raios_de_sol", "nome": {"pt": "Raios de sol", "en": "Sunbeams", "es": "Rayos de sol"}},
+      {"id": "outono", "nome": {"pt": "Outono", "en": "Autumn", "es": "Otoño"}},
+      {"id": "lago_da_mata", "nome": {"pt": "Lago", "en": "Lake", "es": "Lago"}},
+      {"id": "neve", "nome": {"pt": "Neve", "en": "Snow", "es": "Nieve"}},
+      {"id": "bambuzal", "nome": {"pt": "Bambuzal", "en": "Bamboo", "es": "Bambú"}},
+      {"id": "vaga_lumes", "nome": {"pt": "Vaga-lumes", "en": "Fireflies", "es": "Luciérnagas"}}
+    ]},
+    {"pasta": "deserto", "nome": {"pt": "Deserto", "en": "Desert", "es": "Desierto"}, "papeis": [
+      {"id": "dunas_douradas", "nome": {"pt": "Dunas", "en": "Dunes", "es": "Dunas"}},
+      {"id": "canion", "nome": {"pt": "Cânion", "en": "Canyon", "es": "Cañón"}},
+      {"id": "cactos", "nome": {"pt": "Cactos", "en": "Cacti", "es": "Cactus"}},
+      {"id": "oasis", "nome": {"pt": "Oásis", "en": "Oasis", "es": "Oasis"}},
+      {"id": "caravana", "nome": {"pt": "Caravana", "en": "Caravan", "es": "Caravana"}},
+      {"id": "lua_vermelha", "nome": {"pt": "Lua vermelha", "en": "Red moon", "es": "Luna roja"}}
+    ]},
+    {"pasta": "espaco", "nome": {"pt": "Espaço", "en": "Space", "es": "Espacio"}, "papeis": [
+      {"id": "planeta_anel", "nome": {"pt": "Planeta", "en": "Planet", "es": "Planeta"}},
+      {"id": "nebulosa", "nome": {"pt": "Nebulosa", "en": "Nebula", "es": "Nebulosa"}},
+      {"id": "terra", "nome": {"pt": "Terra", "en": "Earth", "es": "Tierra"}},
+      {"id": "galaxia", "nome": {"pt": "Galáxia", "en": "Galaxy", "es": "Galaxia"}},
+      {"id": "marte", "nome": {"pt": "Marte", "en": "Mars", "es": "Marte"}},
+      {"id": "foguete", "nome": {"pt": "Foguete", "en": "Rocket", "es": "Cohete"}}
+    ]}
+  ]
+}

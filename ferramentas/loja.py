@@ -17,6 +17,7 @@ import json
 import re
 import struct
 import sys
+import urllib.request
 import zipfile
 from datetime import datetime, timezone
 from pathlib import Path
@@ -25,6 +26,7 @@ RAIZ = Path(__file__).resolve().parent.parent
 SAIDA = RAIZ / "saida"
 PUBLICADO = RAIZ / "catalogo" / "catalogo.json"
 MIDIA = "https://raw.githubusercontent.com/roothubsoftwares/AuriumStore/main/catalogo/midia"
+RELEASES = "https://api.github.com/repos/roothubsoftwares/AuriumStore/releases?per_page=100&page="
 DOWNLOADS = "https://github.com/roothubsoftwares/AuriumStore/releases/download"
 
 FORMATO = 1
@@ -35,6 +37,8 @@ APARELHOS = ("cardputer", "cardputer_adv")
 VITRINE = "loja/"  # textos e prints da página do app: vão para o catálogo, não para o pacote
 MAX_SOBRE, MAX_PRINTS, MAX_CATALOGO = 600, 4, 256 * 1024
 ICONES = (36, 20, 10)  # área de trabalho, listas e barra superior
+BANNER, MINIATURA = (216, 36), (68, 38)  # a propaganda e os papéis de parede na Loja
+MAX_BANNERS, MAX_TEMAS, PAPEIS_TEMA = 6, 16, 6
 MAX_ID, MAX_NOME, MAX_VERSAO = 23, 27, 15  # bytes que cabem nos campos do firmware
 MAX_DESCRICAO = 120
 MAX_MEMORIA_KB = 120
@@ -147,6 +151,20 @@ def gerar_icone(img, lado):
         v = ((b[i] >> 3) << 11) | ((b[i + 1] >> 2) << 5) | (b[i + 2] >> 3)
         saida += bytes([v >> 8, v & 0xFF, b[i + 3]])
     return bytes(saida)
+
+
+def cru565(img):
+    """Os pixels de uma imagem RGB em RGB565, com o byte alto primeiro (a ordem da tela)."""
+    b, saida = img.tobytes(), bytearray()
+    for i in range(0, len(b), 3):
+        v = ((b[i] >> 3) << 11) | ((b[i + 1] >> 2) << 5) | (b[i + 2] >> 3)
+        saida += bytes([v >> 8, v & 0xFF])
+    return bytes(saida)
+
+
+def gerar_cru(dados, tamanho, onde):
+    """Imagem sem transparência: largura, altura, 0, 0 e os pixels em RGB565."""
+    return bytes([*tamanho, 0, 0]) + cru565(abrir_imagem(dados, tamanho, onde).convert("RGB"))
 
 
 def com_icones(arquivos):
@@ -396,6 +414,58 @@ def versao_tupla(v):
     return tuple(int(n) for n in v.split("."))
 
 
+def contar_downloads(anterior):
+    """{id: downloads de todas as versões}, do GitHub. Sem internet, valem os do catálogo publicado."""
+    try:
+        conta = {}
+        for pagina in range(1, 100):
+            with urllib.request.urlopen(RELEASES + str(pagina), timeout=20) as r:
+                lista = json.load(r)
+            for release in lista:
+                for arq in release["assets"]:
+                    if arq["name"].endswith(".aup"):
+                        ident = arq["name"].rsplit("-", 1)[0]
+                        conta[ident] = conta.get(ident, 0) + arq["download_count"]
+            if len(lista) < 100:
+                return conta
+    except (OSError, ValueError, KeyError) as e:
+        print(f"aviso: não consegui contar os downloads ({e}); fica a contagem anterior")
+    return {x["id"]: x.get("downloads", 0) for x in anterior["apps"]}
+
+
+def ler_destaques(ids, guardar):
+    """Os banners da Loja: destaques/ordem.json diz quais apps, e <id>.png é a imagem."""
+    pasta = RAIZ / "destaques"
+    ordem = ler_json((pasta / "ordem.json").read_bytes(), "destaques/ordem.json").get("apps", [])
+    if len(ordem) > MAX_BANNERS or not set(ordem) <= set(ids):
+        raise Erro(f"destaques/ordem.json: até {MAX_BANNERS} apps, todos do catálogo")
+    return [{"app": i, "imagem": guardar(gerar_cru((pasta / f"{i}.png").read_bytes(), BANNER, f"destaques/{i}.png"), "bin")}
+            for i in ordem]
+
+
+def ler_temas(guardar):
+    """A aba Papéis de parede: um tema por tela, cada imagem com a miniatura e o arquivo inteiro."""
+    pasta, vistos, saida = RAIZ / "papeis", set(), []
+    for t in ler_json((pasta / "papeis.json").read_bytes(), "papeis/papeis.json").get("temas", []):
+        papeis = []
+        for p in t["papeis"]:
+            if p["id"] in vistos or not re.fullmatch(r"[a-z0-9_]{1,23}", p["id"]):
+                raise Erro(f"papeis/papeis.json: id repetido ou inválido: {p['id']}")
+            vistos.add(p["id"])
+            img = abrir_imagem((pasta / t["pasta"] / f"{p['id']}.png").read_bytes(), (240, 135), p["id"]).convert("RGB")
+            mini = io.BytesIO()
+            img.resize(MINIATURA, 1).save(mini, "PNG")  # 1 = LANCZOS
+            papeis.append({"id": p["id"], "nome": p["nome"],
+                           "imagem": guardar(gerar_cru(mini.getvalue(), MINIATURA, p["id"]), "bin"),
+                           "arquivo": guardar(cru565(img), "raw")})
+        if not 1 <= len(papeis) <= PAPEIS_TEMA:
+            raise Erro(f"papeis/papeis.json: o tema {t['pasta']} precisa de 1 a {PAPEIS_TEMA} imagens")
+        saida.append({"nome": t["nome"], "papeis": papeis})
+    if len(saida) > MAX_TEMAS:
+        raise Erro(f"papeis/papeis.json: até {MAX_TEMAS} temas")
+    return saida
+
+
 def cmd_catalogo(a):
     fichas = list((RAIZ / "terceiros").glob("*.json"))
     if fichas:
@@ -406,6 +476,7 @@ def cmd_catalogo(a):
     chave = carregar_chave(a.chave)
     agora = datetime.now(timezone.utc)
     apps, midia = [], {}
+    downloads = contar_downloads(anterior)
 
     def guardar(dados, extensao):  # o nome é o hash: um arquivo publicado nunca muda
         nome = f"{sha256(dados)}.{extensao}"
@@ -429,13 +500,17 @@ def cmd_catalogo(a):
             "icone": guardar(icone, "bin"), "prints": [guardar(p, "jpg") for p in prints],
             "aurium_min": m["aurium_min"], "autor": m["autor"], "origem": "oficial",
             "permissoes": m["permissoes"], "memoria_kb": m["memoria_kb"], "cor": m["cor"],
-            "tamanho": len(dados), "sha256": sha256(dados),
+            "tamanho": len(dados), "sha256": sha256(dados), "downloads": downloads.get(m["id"], 0),
             "url": f"{DOWNLOADS}/{m['id']}-{m['versao']}/{m['id']}-{m['versao']}.aup",
         })
 
+    apps.sort(key=lambda x: (-x["downloads"], x["id"]))  # a Loja mostra nesta ordem
+    destaques, temas = ler_destaques([x["id"] for x in apps], guardar), ler_temas(guardar)
+
     serie = anterior["serie"] + 1
     catalogo = {"formato": FORMATO, "serie": serie,
-                "gerado": agora.strftime("%Y-%m-%dT%H:%M:%SZ"), "midia": MIDIA, "apps": apps}
+                "gerado": agora.strftime("%Y-%m-%dT%H:%M:%SZ"), "midia": MIDIA, "apps": apps,
+                "destaques": destaques, "temas": temas}  # depois de apps: o firmware antigo para ali
     dados = json.dumps(catalogo, ensure_ascii=False, separators=(",", ":")).encode("utf-8")
     if len(dados) > MAX_CATALOGO:
         raise Erro(f"o catálogo passou de {MAX_CATALOGO // 1024} KB, o máximo que o aparelho aceita")
