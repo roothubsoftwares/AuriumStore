@@ -44,9 +44,9 @@
       {"id": "planeta_anel", "nome": {"pt": "Planeta", "en": "Planet", "es": "Planeta"}},
       {"id": "nebulosa", "nome": {"pt": "Nebulosa", "en": "Nebula", "es": "Nebulosa"}},
       {"id": "terra", "nome": {"pt": "Terra", "en": "Earth", "es": "Tierra"}},
-      {"id": "galaxia", "nome": {"pt": "Galáxia", "en": "Galaxy", "es": "Galaxia"}},
+      {"id": "lua", "nome": {"pt": "Lua", "en": "Moon", "es": "Luna"}},
       {"id": "marte", "nome": {"pt": "Marte", "en": "Mars", "es": "Marte"}},
-      {"id": "foguete", "nome": {"pt": "Foguete", "en": "Rocket", "es": "Cohete"}}
+      {"id": "galaxia", "nome": {"pt": "Galáxia", "en": "Galaxy", "es": "Galaxia"}}
     ]}
   ]
 }
