@@ -1,2 +1,2 @@
-{"formato":1,"tipo":"catalogo","nome":"catalogo.json","versao":"2","tamanho":10483,"sha256":"891993d68e6527c5a60e75f5699da77be4237b2395e55d472a1303daa3bb0e86"}
-42ed8a4350e135c9d9c6c452efb5a0317ff16a3b62fcb308ba8692c07ea03094dd31d3fa10a88c6b7cbf9f9da188970873297b2a6bdbad745200efcb3350f100
+{"formato":1,"tipo":"catalogo","nome":"catalogo.json","versao":"3","tamanho":12524,"sha256":"a814dbf514fa3f258256b265528f5ce53e45bc480549015a17e8588876f3f5ed"}
+e1c9c3d3436f57890e3e7cdd92fb4abbd8baad8a028f302f3f9b38ddf59d15e8086ec214142c333a1bcbbd2c3beab04f90b40cc89cdfd3cb35b0def19371b903
