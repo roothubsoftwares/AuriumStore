@@ -18,6 +18,27 @@ local A = {
   C = C, ESCURO = ESCURO, FAIXA = FAIXA, LINHA = LINHA, TRILHO = TRILHO,
 }
 
+-- ==== Mouse ================================================================================
+
+-- O que dá para clicar, anotado durante o desenho e entregue ao sistema no fim (ui.alvo não vale
+-- dentro do ui.quadro). 'o': a letra ou o nome de uma tecla, ou o número do item, que ganha o foco
+-- e recebe um Enter.
+local alvos, achados, no_quadro
+local itens = {}
+
+local function alvo(x, y, w, h, o)
+  if not ui.alvo then return end  -- sistema de antes do mouse
+  if no_quadro then
+    if alvos then alvos[#alvos + 1] = { x, y, w, h, o } end
+    return
+  end
+  if type(o) == "number" then
+    itens[#itens + 1] = o
+    o = #itens
+  end
+  ui.alvo(x, y, w, h, o)
+end
+
 -- ==== Desenho ==============================================================================
 
 local function cortar(s, max, tam, neg)
@@ -37,6 +58,7 @@ local function com_atalho(s, x, y, neg, cor, letra)
   escrever(s, x, y, neg, cor)
   local i = s:lower():find(letra:lower(), 1, true)
   if not i then return end
+  alvo(x, y, ui.largura_texto(s, 12, neg), 16, letra:lower())
   local a = x + ui.largura_texto(s:sub(1, i - 1), 12, neg)
   ui.retangulo(a, y + 13, ui.largura_texto(s:sub(i, i), 12, neg) - 1, 1, cor or C.texto, true)
 end
@@ -52,12 +74,14 @@ local function imagem(nome, cx, cy, tam, y0, y1)
 end
 
 local function titulo(s)
+  if A.E.tela ~= "casa" then alvo(0, 0, 240, 15, "esc") end
   escrever(cortar(s, 228, 12, true), 4, 0, true)
   ui.linha(0, 15, 239, 15, LINHA)
 end
 
 local function tecla(t)
   local on = A.aceso == t.k
+  if not t.apagada then alvo(t.x, t.y, t.w, t.h or 15, t.k) end
   ui.retangulo(t.x, t.y, t.w, t.h or 15, on and C.destaque or FAIXA, true, 3)
   if not on then ui.retangulo(t.x, t.y, t.w, t.h or 15, LINHA, false, 3) end
   local cor = on and C.branco or t.apagada and TRILHO or C.texto
@@ -140,6 +164,7 @@ end
 
 for n, f in pairs {
   cortar = cortar,
+  alvo = alvo,
   escrever = escrever,
   com_atalho = com_atalho,
   seta = seta,
@@ -165,6 +190,7 @@ T.casa = {
       local i, cy = t + l, 7 + 20 * l
       local c, f = A.controles[i], t + l == A.E.foco
       if c then
+        alvo(8, cy - 9, 222, 19, i)
         imagem(c.tipo, 22, cy, 16, y0, y1)
         escrever(cortar(c.nome, 190, 12, f), 36, cy - 7, f)
       else
@@ -233,10 +259,16 @@ T.opcoes = {
 
 function on_draw()
   local d = achar(A.E.tela).desenhar
+  no_quadro = true
   ui.quadro(function(y0, y1)
     ui.limpar()
+    alvos = y0 <= 0 and {} or nil  -- o desenho é chamado uma vez por faixa: vale só a primeira
+    if alvos then achados = alvos end
     d(y0, y1)
   end)
+  no_quadro, alvos, itens = false, nil, {}
+  for _, a in ipairs(achados) do alvo(a[1], a[2], a[3], a[4], a[5]) end
+  achados = nil
 end
 
 local function carregar()
@@ -249,6 +281,12 @@ function on_start()
 end
 
 function on_key(t)
+  if t.tecla == "clique" then
+    local i = itens[t.alvo]
+    if not i then return end
+    if t.direito and A.E.tela ~= "casa" then t.tecla = "esc"
+    else A.E.foco, t.tecla = i, t.direito and "opcoes" or "enter" end
+  end
   return achar(A.E.tela).tecla(t)
 end
 

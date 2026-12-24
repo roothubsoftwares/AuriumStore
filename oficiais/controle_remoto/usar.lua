@@ -105,6 +105,7 @@ local function desenhar_lista()
   local t = topo(n, 5)
   for l = 1, math.min(5, n) do
     local cy, f = 7 + 20 * l, t + l == A.E.foco
+    A.alvo(8, cy - 9, 222, 19, t + l)
     ui.retangulo(18, cy - 3, 7, 7, f and A.aceso == "lista" and C.destaque or TRILHO, true, 3)
     escrever(cortar(nome_botao(A.R.botoes[t + l]), 190, 12, f), 36, cy - 7, f)
     if f then seta(14, cy) end

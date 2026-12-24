@@ -19,6 +19,7 @@ T.tipo = {
     titulo(L.que_aparelho)
     for i, t in ipairs(TIPOS) do
       local cx, cy = 44 + 76 * ((i - 1) % 3), 39 + 42 * ((i - 1) // 3)
+      A.alvo(cx - 24, cy - 18, 48, 36, i)
       imagem(t, cx, cy, 30, y0, y1)
       if i == A.E.foco then
         seta(cx - 15, cy)
@@ -75,12 +76,14 @@ T.marca = {
     if A.E.foco <= n then t = topo(n, 4) else t = math.min(A.E.topo or 0, math.max(0, n - 4)) end
     for l = 1, math.min(4, n) do
       local y, f = 25 + 16 * l, t + l == A.E.foco
+      A.alvo(8, y, 222, 16, t + l)
       escrever(cortar(marcas:match("[^\t]+", achadas[t + l]), 190, 12, f), 30, y, f)
       if f then seta(30, y + 8) end
     end
     if n == 0 then escrever(L.nao_achei, 30, 41, false, C.secundario) end
     rolagem(41, 60, n, 4, t)
     ui.linha(0, 104, 239, 104, LINHA)
+    A.alvo(8, 105, 222, 15, n + 1)
     escrever(L.nao_sei, 30, 105, A.E.foco == n + 1)
     if A.E.foco == n + 1 then seta(30, 113) end
   end,

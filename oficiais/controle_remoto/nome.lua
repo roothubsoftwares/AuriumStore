@@ -45,6 +45,8 @@ T.nome = {
     local vx = 230 - lw - 18 - ui.largura_texto(L.voltar, 12, true)
     escrever(L.salvar, 230 - lw, 97, true, C.destaque)
     escrever(L.voltar, vx, 97, true)
+    A.alvo(230 - lw - 4, 94, lw + 8, 20, 2)
+    A.alvo(vx - 4, 94, 226 - lw - vx, 20, 3)
     if A.E.foco == 1 then seta(98, 60) else seta(A.E.foco == 2 and 230 - lw or vx, 105) end
   end,
   tecla = function(t)
