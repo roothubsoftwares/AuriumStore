@@ -13,4 +13,4 @@ São 11 colunas e 16 linhas. Além das peças de 4 pedaços, caem duas de 3. Os 
 Pontos
 1 linha vale 50, 2 valem 150, 3 valem 350 e 4 valem 700, vezes o nível. A cada 8 linhas o nível sobe e as peças caem mais rápido.
 
-O recorde fica guardado. Opt + H guarda a partida como está.
+O recorde fica guardado. Opt + . guarda a partida como está.
