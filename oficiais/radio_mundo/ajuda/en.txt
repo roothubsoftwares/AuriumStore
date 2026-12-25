@@ -1,0 +1,18 @@
+Live radio from all over the world, over the internet. Needs Wi-Fi.
+
+CHOOSING
+Pick the country, the city and then the station, with the arrows and Enter. In countries with many cities, like the United States, pick the state first. Esc goes back one list.
+In the country, state and city lists, type the start of a name to jump to it. "Other stations", at the end of a country, has the ones that don't say their city.
+
+LISTENING
+Enter on a station plays it. Enter again, or T, opens the large screen, with the song name when the station sends it.
+Space: stop and play again. - and =: volume.
+F: add to favorites, or remove. They are at the top of the country list.
+
+USING OTHER APPS WHILE LISTENING
+Minimize with Opt + period: the radio keeps playing. Closing the app stops the music. If an app needs a lot of memory, the radio stops and comes back by itself when that app closes.
+
+DIDN'T PLAY?
+The stations belong to other people and sometimes go off the air. Try another. If the sound breaks up, move closer to the router.
+
+Stations: Radio Browser (radio-browser.info). Cities: Natural Earth. Both are public domain.

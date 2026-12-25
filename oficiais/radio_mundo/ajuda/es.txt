@@ -1,0 +1,18 @@
+Radios en vivo de todo el mundo, por internet. Necesita Wi-Fi.
+
+ELEGIR
+Elige el país, la ciudad y después la radio, con las flechas y Enter. En los países con muchas ciudades, como España, elige antes la región. Esc vuelve una lista.
+En las listas de países, regiones y ciudades, escribe el comienzo del nombre para ir directo. "Otras radios", al final de un país, reúne las que no dicen su ciudad.
+
+OÍR
+Enter en la radio la enciende. Enter otra vez, o T, abre la pantalla grande, con el nombre de la canción cuando la radio lo envía.
+Espacio: parar y volver a oír. - y =: volumen.
+F: guardar en favoritas, o quitar. Están arriba de la lista de países.
+
+USAR OTRAS APPS MIENTRAS OYES
+Minimiza con Opt + punto: la radio sigue. Cerrar la app detiene la música. Si una app necesita mucha memoria, la radio para y vuelve sola cuando esa app se cierre.
+
+¿NO SONÓ?
+Las radios son de otras personas y a veces dejan de emitir. Prueba otra. Si el sonido se corta, acércate al router.
+
+Radios: Radio Browser (radio-browser.info). Ciudades: Natural Earth. Ambos son de dominio público.

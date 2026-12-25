@@ -1,0 +1,160 @@
+Afghanistan	1	32864	18	AF
+Albania	3	25935	61	AL
+Algeria	1	9340	18	DZ
+Angola	2	32827	37	AO
+Argentina	35	3622	338	AR	E
+Armenia	2	32260	42	AM
+Aruba	1	30161	24	AW
+Australia	12	29155	282	AU
+Austria	7	12109	173	AT
+Azerbaijan	2	31900	39	AZ
+Bangladesh	2	24574	41	BD
+Barbados	1	29437	24	BB
+Belarus	1	31550	19	BY
+Belgium	7	16374	170	BE
+Belize	1	32922	22	BZ
+Benin	1	31387	21	BJ
+Bolivia	7	16204	170	BO
+Bosnia and Herzegovina	6	28782	152	BA
+Botswana	1	32711	21	BW
+Brazil	89	2313	593	BR	E
+Bulgaria	4	13663	111	BG
+Burkina Faso	2	31674	48	BF
+Cambodia	2	27432	45	KH
+Cameroon	1	32792	18	CM
+Canada	59	1008	339	CA	E
+Cape Verde	2	32144	39	CV
+Chile	24	22143	556	CL
+Colombia	28	27545	656	CO
+Comoros	1	32240	20	KM
+Costa Rica	2	27100	42	CR
+Croatia	8	25312	192	HR
+Cuba	2	19290	42	CU
+Cyprus	2	29806	43	CY
+Czech Republic	6	26637	169	CZ
+Denmark	10	28435	242	DK
+Dominica	1	32457	20	DM
+Dominican Republic	2	32325	83	DO
+Ecuador	8	22717	186	EC
+Egypt	3	10459	54	EG
+El Salvador	2	17145	78	SV
+Eritrea	1	32902	20	ER
+Estonia	3	32183	57	EE
+Ethiopia	1	29641	25	ET
+Falkland Islands	1	32882	20	FK
+Faroe Islands	1	32037	22	FO
+Fiji	1	32732	18	FJ
+Finland	5	31222	109	FI
+France	45	8330	1010	FR
+French Polynesia	1	31122	20	PF
+Georgia	1	32750	21	GE
+Germany	51	1347	430	DE	E
+Ghana	7	26034	181	GH
+Gibraltar	1	33116	22	GI
+Greece	11	27142	250	GR
+Grenada	1	31874	26	GD
+Guatemala	2	31073	49	GT
+Guinea	2	25996	38	GN
+Guyana	2	29717	49	GY
+Haiti	3	32499	104	HT
+Honduras	2	29078	77	HN
+Hong Kong	1	31762	22	HK
+Hungary	11	13377	286	HU
+Iceland	1	31784	23	IS
+India	18	15710	400	IN
+Indonesia	15	25504	361	ID
+Iraq	4	17060	85	IQ
+Ireland	8	14483	193	IE
+Israel	1	29666	51	IL
+Italy	35	11250	694	IT
+Ivory Coast	2	31185	37	CI
+Jamaica	4	28201	123	JM
+Japan	1	22699	18	JP
+Kazakhstan	1	27082	18	KZ
+Kenya	2	28714	68	KE
+Kosovo	1	24615	20	-99
+Kuwait	1	32122	22	KW
+Latvia	1	24635	17	LV
+Lebanon	1	19332	19	LB
+Lesotho	1	33047	25	LS
+Liberia	1	31508	21	LR
+Liechtenstein	1	32944	18	LI
+Lithuania	2	29766	40	LT
+Luxembourg	3	25865	70	LU
+Madagascar	1	31331	26	MG
+Malaysia	3	26806	73	MY
+Malta	1	33072	22	MT
+Mauritius	2	15665	45	MU
+Mexico	101	2906	716	MX	E
+Moldova	2	26598	39	MD
+Monaco	1	27044	19	MC
+Montenegro	1	32603	23	ME
+Morocco	4	11944	76	MA
+Mozambique	2	33009	38	MZ
+Myanmar	1	31529	21	MM
+Namibia	1	32771	21	NA
+Nepal	3	32059	63	NP
+Netherlands	14	10902	348	NL
+New Caledonia	1	28677	18	NC
+New Zealand	8	29461	180	NZ
+Nicaragua	3	28345	90	NI
+Nigeria	7	25025	160	NG
+North Korea	1	28324	21	KP
+North Macedonia	1	32671	20	MK
+Norway	9	29849	219	NO
+Oman	1	28695	19	OM
+Pakistan	4	14676	84	PK
+Palestine	1	30139	22	PS
+Panama	1	32408	49	PA
+Papua New Guinea	1	32984	25	PG
+Paraguay	0	31357	30	PY
+People's Republic of China	7	30314	173	CN
+Peru	17	24652	373	PE
+Philippines	3	31408	100	PH
+Poland	18	10513	389	PL
+Portugal	19	14057	426	PT
+Republic of the Congo	1	32691	20	CG
+Romania	32	22971	744	RO
+Russia	13	13774	283	RU
+Rwanda	1	30068	20	RW
+Saint Kitts and Nevis	1	31939	23	KN
+Saint Lucia	1	31829	22	LC
+Saint Vincent and the Grenadines	1	32962	22	VC
+Samoa	1	32810	17	WS
+San Marino	1	33161	23	SM
+Saudi Arabia	1	27063	19	SA
+Senegal	2	27477	68	SN
+Serbia	6	30185	129	RS
+Seychelles	1	32650	21	SC
+Singapore	1	31851	23	SG
+Slovakia	3	30487	62	SK
+Slovenia	2	23715	44	SI
+South Africa	11	30812	261	ZA
+South Korea	4	31962	75	KR
+Spain	47	1777	536	ES	E
+Sri Lanka	5	30549	111	LK
+Sudan	1	31142	24	SD
+Suriname	1	32302	23	SR
+Sweden	6	26879	165	SE
+Switzerland	17	26215	383	CH
+Syria	2	31722	40	SY
+Tanzania	6	28934	144	TZ
+Thailand	6	30660	152	TH
+The Bahamas	1	31166	19	BS
+The Gambia	1	32626	24	GM
+Togo	2	27392	40	TG
+Tonga	1	33138	23	TO
+Trinidad and Tobago	2	30088	51	TT
+Tunisia	5	16110	94	TN
+Turkey	24	16544	498	TR
+Turkish Republic of Northern Cyprus	1	33094	22	-99
+Uganda	4	31569	105	UG
+Ukraine	3	12020	89	UA
+United Arab Emirates	3	22903	68	AE
+United Kingdom	40	14760	905	GB
+United States of America	302	0	1008	US	E
+Uruguay	4	25185	127	UY
+Uzbekistan	1	31807	22	UZ
+Vanuatu	1	32477	22	VU
+Venezuela	9	21905	238	VE
+Yemen	1	17042	18	YE

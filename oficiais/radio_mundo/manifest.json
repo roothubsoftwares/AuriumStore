@@ -1,0 +1,32 @@
+{
+  "id": "radio_mundo",
+  "nome": {
+    "pt": "Rádio Mundo",
+    "en": "World Radio",
+    "es": "Radio Mundo"
+  },
+  "descricao": {
+    "pt": "Rádios ao vivo de 160 países: escolha o país, a cidade e ouça.",
+    "en": "Live radio from 160 countries: pick a country, a city and listen.",
+    "es": "Radios en vivo de 160 países: elige el país, la ciudad y escucha."
+  },
+  "categoria": "midia",
+  "aparelhos": [
+    "cardputer",
+    "cardputer_adv"
+  ],
+  "versao": "1.0.0",
+  "aurium_min": "0.0.14",
+  "autor": "Aurium",
+  "permissoes": [
+    "net",
+    "audio"
+  ],
+  "idiomas": [
+    "pt",
+    "en",
+    "es"
+  ],
+  "memoria_kb": 70,
+  "cor": "#10395C"
+}

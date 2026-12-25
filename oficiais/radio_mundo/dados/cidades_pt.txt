@@ -1,0 +1,1475 @@
+Auburn	1	310512	59
+Birmingham	5	227957	251
+Dothan	1	314491	52
+Florence	1	281950	59
+Huntsville	5	310044	352
+Mobile	11	261419	739
+Montgomery	2	302861	141
+Selma	2	301267	118
+Tuscaloosa	1	249798	70
+Anchorage	3	290631	183
+Circle	1	298532	63
+Eagle	2	275087	110
+Fairbanks	2	187753	138
+Juneau	1	325089	49
+Talkeetna	1	295742	58
+Wrangell	1	213444	72
+Flagstaff	2	150560	120
+Glendale	1	327681	48
+Phoenix	5	106247	234
+Prescott	1	283938	47
+Safford	1	312215	63
+Tucson	3	203249	135
+Conway	1	330605	70
+Fayetteville (Arkansas)	1	220229	72
+Hot Springs	1	254954	90
+Little Rock	1	245917	79
+Texarkana	1	282175	57
+Arcata	1	317824	74
+Bishop	1	329197	54
+Chico	1	145148	84
+Eureka	8	142404	532
+Fresno	1	78421	81
+Irvine	4	267347	315
+Lancaster	2	253039	109
+Los Angeles	15	65392	865
+Modesto	5	144096	260
+Monterey	5	30784	272
+Oakland	4	284043	212
+Palm Springs	1	281212	47
+Pasadena	1	193680	55
+Sacramento	4	256412	263
+San Bernardino	2	281070	142
+San Diego	3	303505	159
+San Luis Obispo	1	247197	58
+San Mateo	2	297507	130
+Santa Bárbara	2	115777	116
+Santa Maria	1	236946	81
+Santa Rosa	2	246902	147
+São Francisco	10	176702	634
+São José	4	287140	243
+Vallejo	1	217169	62
+Asheville	2	255812	167
+Charlotte	3	287801	128
+Durham	2	128277	140
+Fayetteville (North Carolina)	1	311453	44
+Goldsboro	2	257923	108
+Greensboro	2	316721	114
+Raleigh	6	212005	445
+Wilmington (North Carolina)	1	155240	65
+Anderson	2	307621	127
+Charleston (South Carolina)	1	292764	70
+Colúmbia	2	323501	140
+Orangeburg	3	252139	163
+Rock Hill	1	291838	39
+Spartanburg	1	287383	46
+Colorado Springs	2	325399	110
+Denver	5	171923	293
+Fort Collins	2	229111	121
+Glenwood Springs	1	328991	87
+Grand Junction	2	263061	148
+Montrose	2	324028	94
+Hartford	3	275843	183
+New London	1	317369	42
+Stamford	1	283535	85
+Rapid City	1	272051	56
+Sioux Falls	1	274804	39
+Dover	10	328054	537
+Wilmington (Delaware)	2	289348	106
+Cape Coral	2	264697	160
+Coral Springs	1	203384	63
+Crestview	2	269114	110
+Daytona Beach	1	273539	64
+Fort Myers	1	47021	45
+Fort Pierce	1	294571	93
+Jacksonville	3	296790	171
+Key West	1	278506	40
+Melbourne	3	239431	216
+Miami	12	49983	722
+Naples	1	285521	61
+Ocala	4	310904	262
+Orlando	9	80498	509
+Palm Coast	1	160151	78
+Panama City	2	274002	160
+Pensacola	15	219213	1016
+São Petersburgo	2	290127	164
+Tallahassee	3	203725	135
+Tampa	13	153695	812
+West Palm Beach	1	310643	30
+Winter Haven	2	211522	138
+Albany (Georgia)	2	289257	91
+Atlanta	7	235742	456
+Columbus (Georgia)	1	314062	56
+Dalton	1	330277	46
+Macon	1	259132	42
+Marietta	1	308604	85
+Savannah	2	306585	102
+Valdosta	1	295098	73
+Hilo	1	323335	56
+Honolulu	14	175456	709
+Wailuku	1	323391	59
+Lewiston (Idaho)	2	308974	101
+Twin Falls	1	330017	62
+Alton	1	292393	58
+Aurora	1	268392	55
+Carbondale	1	270472	65
+Chicago	19	259736	1165
+Decatur	1	310787	60
+Elgin	3	266253	151
+Joliet	3	290814	213
+Quincy	1	317702	70
+Rockford	1	282232	81
+Springfield (Illinois)	1	319680	45
+Urbana	5	300720	311
+Waukegan	1	298195	77
+Bloomington	1	200994	60
+Elkhart	1	319993	77
+Evansville	3	240872	205
+Fort Wayne	3	291628	210
+Gary	3	300476	244
+Indianápolis	7	256867	463
+South Bend	1	304593	82
+Burlington (Iowa)	1	225424	107
+Cedar Rapids	1	311166	38
+Iowa City	1	319568	59
+Lawrence	1	317197	85
+Salina	1	299569	123
+Wichita	2	319426	142
+Bowling Green	1	251593	59
+Covington	2	326573	114
+Frankfort	1	318739	60
+London	1	291877	60
+Louisville	3	307825	269
+Paducah	1	279283	52
+Baton Rouge	6	199088	510
+Lake Charles	1	222885	64
+Metairie	2	246512	145
+Monroe	1	280392	62
+Nova Orleans	5	264857	284
+Slidell	1	316450	88
+Augusta	1	224278	80
+Houlton	2	148567	119
+Lewiston (Maine)	1	312752	63
+Presque Isle	1	302635	78
+Waterville	18	249986	926
+Baltimore	2	271919	132
+Hagerstown	4	221793	219
+St. Charles (Maryland)	1	320604	77
+Boston	14	206341	796
+Lowell	3	289093	164
+Springfield (Massachusetts)	6	295171	376
+Worcester	5	288157	271
+Cadillac	1	304387	84
+Detroit	11	126650	802
+Flint	1	304131	56
+Grand Rapids	15	277292	814
+Hancock	2	306209	120
+Kalamazoo	1	282313	31
+Lansing	1	307149	69
+Marquette	2	263794	102
+Muskegon	1	306506	79
+Pontiac	3	319244	182
+Traverse City	1	255979	94
+Duluth	2	225275	113
+Mankato	1	291394	65
+Minneapolis	3	258169	213
+Saint Paul	2	138455	120
+Virginia	5	264207	252
+Biloxi	2	280102	290
+Gulfport	1	330323	69
+Hattiesburg	1	303943	67
+Jackson	1	323866	51
+Columbia	1	320070	72
+Independence	2	226027	132
+Jefferson City	1	299019	115
+Kansas City	4	122605	301
+Springfield (Missouri)	2	55231	143
+St. Charles (Missouri)	2	280943	127
+St. Joseph	1	330818	69
+St. Louis	4	288469	241
+Billings	1	319173	71
+Bozeman	1	247311	73
+Hardin	1	326830	55
+Helena	1	316651	70
+Missoula	1	211704	61
+Grand Island	1	295800	70
+Lincoln	4	286320	253
+Norfolk (Nebraska)	1	298272	84
+Omaha	2	297347	160
+Carson City	2	242538	130
+Las Vegas	4	238951	239
+Reno	3	170122	200
+Concord	12	200251	682
+Manchester	2	181397	119
+Atlantic City	1	270537	49
+Trenton	2	309577	127
+Buffalo	2	257330	86
+Niagara Falls	2	316320	130
+Nova York	14	0	885
+Syracuse	6	193032	350
+Utica	10	17243	385
+Albuquerque	3	282344	138
+Santa Fé	2	253148	101
+Akron	1	314543	86
+Cleveland	7	131673	409
+Columbus (Ohio)	6	109200	352
+Dayton	3	306732	189
+Mansfield	1	314835	57
+Toledo	2	284839	94
+Youngstown	1	291340	54
+McAlester	1	278416	90
+Norman	1	264574	51
+Stillwater	1	246798	104
+Tulsa	1	280883	60
+Albany (Oregon)	1	263209	85
+Bend	2	259174	108
+Eugene	2	271282	124
+Grants Pass	1	237859	62
+Medford	1	241560	82
+Portland	7	241735	385
+Tillamook	1	239361	70
+Allentown	3	298833	186
+Beaver Falls	2	289454	154
+Erie	8	146283	520
+Filadélfia	8	55610	459
+Harrisburg	2	274162	141
+Pittsburgh	12	244113	678
+Scranton	1	273221	70
+State College	3	324713	165
+York	1	323641	65
+Providence	12	242876	636
+Chattanooga	4	241251	309
+Johnson City	3	251926	213
+Kingsport	1	329078	70
+Memphis	7	247384	449
+Murfreesboro	3	227283	239
+Nashville	3	312978	158
+Alpine	1	300223	74
+Amarillo	2	329796	93
+Austin	5	140095	241
+Baytown	1	236789	64
+Brownwood	1	315357	65
+Cleburne	1	269838	57
+Corpus Christi	1	327972	82
+Dallas	7	232917	460
+Del Rio	2	252432	134
+Dumas	1	326081	60
+Fort Worth	3	68104	160
+Galveston	1	288101	56
+Houston	10	229518	555
+Laredo	2	210910	128
+McAllen	2	326329	149
+Midland	1	276616	71
+San Angelo	2	315007	134
+San Antonio	7	301731	404
+Temple	1	321699	60
+Waco	1	252913	70
+Logan	1	225148	72
+Moab	2	236689	100
+Nephi	1	323768	44
+Salt Lake City	2	266833	168
+Burlington (Vermont)	1	265895	111
+Montpelier	9	240349	523
+Blacksburg	1	204399	69
+Bristol	2	268625	116
+Charlottesville	2	156731	137
+Hampton	1	303039	42
+Norfolk (Virginia)	1	294500	71
+Richmond	3	251695	177
+Roanoke	3	274843	167
+Virginia Beach	2	272304	97
+Beckley	1	266763	70
+Charleston (West Virginia)	11	265141	569
+Clarksburg	5	227522	435
+Parkersburg	6	170322	442
+Wheeling	2	253459	120
+Olympia	1	289864	26
+Seattle	5	123194	372
+Spokane	1	221695	98
+Tacoma	1	214191	67
+Vancouver	1	307097	52
+Washington	17	75240	1031
+Yakima	2	245996	124
+Eau Claire	1	311877	73
+Fond du Lac	1	315309	48
+Green Bay	2	293120	114
+Janesville	1	228462	94
+Madison	3	309380	197
+Milwaukee	1	183869	69
+Racine	1	312385	60
+Sheboygan	1	325959	85
+Waukesha	1	229456	62
+Laramie	1	330725	58
+Edmonton	5	198793	295
+Lethbridge	2	195111	148
+Red Deer	2	279695	151
+Abbotsford	1	317129	68
+Kamloops	1	280044	58
+Penticton	1	279208	75
+Prince George	1	273603	85
+Vancouver	2	187613	140
+Charlottetown	4	158441	258
+Brandon	1	326478	60
+Gimli	1	326687	62
+Winnipeg	3	197775	233
+Amherst	2	240195	154
+Antigonish	1	310743	44
+Baddeck	1	286693	49
+Halifax	4	267730	299
+Nova Glasgow	1	286742	70
+Sydney	4	267001	248
+Yarmouth	1	211956	49
+Bathurst	2	286184	136
+Edmundston	2	247833	150
+Fredericton	2	296424	172
+Moncton	3	230843	238
+Saint John	1	314892	70
+Kugluktuk	1	318361	30
+Barrie	1	270401	71
+Brockville	1	303664	79
+Hamilton	4	106860	273
+Kapuskasing	1	308852	76
+Kingston	2	219014	199
+Kitchener	2	273688	161
+Little Current	1	302256	68
+Orangeville	1	328591	79
+Orillia	1	303258	79
+Ottawa	5	147226	377
+Sarnia	1	296657	71
+Sioux Lookout	1	256141	60
+Temiskaming Shores	1	308542	62
+Thunder Bay	2	140336	169
+Timmins	1	299357	67
+Toronto	12	885	712
+Drummondville	1	322585	94
+Gaspé	1	329653	67
+Mingan	1	225033	39
+Mont-Laurier	1	182684	75
+Pembroke	2	276687	153
+Quebec	5	157029	253
+Rimouski	4	164104	254
+Rivière-du-Loup	2	289890	139
+Saint-Georges	2	312862	116
+Shawinigan	1	299424	53
+Sherbrooke	1	264499	75
+Trois-Rivières	1	319725	69
+Regina	3	268447	178
+St. John's	5	244928	339
+Inuvik	1	318209	82
+Yellowknife	2	320325	167
+Dawson City	1	311249	66
+Whitehorse	1	317473	82
+Agen	2	270297	104
+Aix-en-Provence	1	322525	60
+Amiens	1	275579	113
+Angers	1	286611	82
+Annecy	2	301385	136
+Bastia	1	224973	60
+Besançon	1	284775	64
+Biarritz	4	276116	216
+Bourges	6	121212	392
+Brest	1	296728	62
+Brive-la-Gaillarde	1	131610	63
+Caen	1	312537	65
+Cherbourg-Octeville	3	249603	195
+Clermont-Ferrand	2	278546	106
+Dijon	1	317655	47
+Dzaoudzi	2	293983	129
+Fort-de-France	14	105062	896
+Grenoble	2	299477	92
+Le Mans	1	310847	57
+Limoges	1	317602	53
+Lorient	2	308749	103
+Lyon	18	93057	1190
+Marselha	3	161789	160
+Metz	2	293876	107
+Montpellier	2	237673	113
+Mulhouse	5	166114	333
+Nantes	17	108366	834
+Nevers	1	1597	44
+Nice	5	243576	287
+Nîmes	4	166447	193
+Orléans	6	156394	337
+Paris	18	8017	1176
+Perpignan	2	82419	98
+Pointe-à-Pitre	14	96373	919
+Reims	1	186710	52
+Rennes	9	137254	569
+Ruão	2	197251	155
+Saint-Benoît	2	272401	113
+Saint-Brieuc	1	259079	53
+Saint-Denis	12	158749	788
+Saint-Étienne	4	187975	243
+Tarbes	1	113874	71
+Toulouse	1	261016	56
+Tours	1	309704	80
+Vichy	1	63297	87
+Outras rádios	10	101399	567
+Argel	2	1641	92
+Freiburg im Breisgau	4	46391	183
+Heidelberg	1	285456	65
+Karlsruhe	5	76851	265
+Mannheim	24	17628	1673
+Stuttgart	22	41807	1323
+Ulm	2	55418	192
+Braunschweig	6	131089	409
+Emden	1	273948	54
+Göttingen	6	126324	326
+Hannover	9	110271	556
+Oldenburg	2	120523	127
+Osnabrück	1	36466	37
+Augsburg	13	133325	1057
+Coburg	3	262313	151
+Hof	24	20795	1538
+Munique	18	47995	1134
+Nuremberg	20	69494	1361
+Regensburg	5	84342	302
+Würzburg	2	86866	136
+Berlim	13	3941	785
+Cottbus	1	181568	58
+Potsdam	6	86428	438
+Bremen	8	59788	509
+Bremerhaven	1	326538	35
+Hamburgo	16	22374	1120
+Frankfurt	10	47066	607
+Gießen	4	139863	232
+Kassel	12	43233	776
+Wiesbaden	2	92461	96
+Schwerin	2	320492	112
+Bielefeld	7	83894	448
+Bonn	8	218014	514
+Colônia	17	2802	1139
+Dortmund	9	118279	510
+Duisburg	10	120650	562
+Düsseldorf	4	41538	224
+Essen	17	184433	1086
+Münster	11	76271	580
+Wuppertal	5	82158	261
+Koblenz	3	119272	175
+Mainz	2	214996	132
+Saarbrücken	6	90456	420
+Chemnitz	9	84764	632
+Dresden	7	199750	501
+Leipzig	17	1733	1029
+Magdeburg	23	44713	1678
+Flensburg	3	168536	187
+Lübeck	2	286812	133
+Erfurt	9	221002	485
+Gera	1	319794	49
+Jena	6	185622	245
+Assiut	6	16317	266
+Cairo	1	2762	40
+Hurghada	1	32403	37
+Bialystok	2	168723	123
+Bydgoszcz	3	262464	142
+Cracóvia	5	71393	244
+Elblag	1	317555	47
+Gdansk	2	63203	94
+Gdynia	1	148404	40
+Gliwice	2	237786	73
+Inowroclaw	1	225388	36
+Katowice	5	29104	246
+Kielce	1	97292	37
+Lodz	8	101966	407
+Lublin	1	100622	43
+Olsztyn	2	232198	133
+Opole	4	203048	152
+Poznan	1	319029	44
+Rzeszów	7	59435	353
+Varsóvia	15	4726	657
+Wroclaw	6	92751	306
+Outras rádios	18	98059	848
+'s-Hertogenbosch	6	198105	318
+Amsterdã	18	23993	1153
+Arnhem	10	181862	698
+Assen	3	167019	136
+Eindhoven	13	191341	874
+Groningen	5	233377	238
+Haarlem	4	77116	206
+Haia	5	5383	254
+Leeuwarden	6	262770	291
+Maastricht	8	208449	456
+Middelburg	2	268741	164
+Roterdã	9	112916	534
+Utrecht	16	26446	1173
+Zwolle	8	201473	481
+Outras rádios	14	190575	766
+Ancona	1	320142	65
+Aosta	1	307048	49
+Asti	1	298595	47
+Bolonha	1	322027	45
+Bolzano	2	198008	97
+Cagliari	4	226745	181
+Campobasso	2	283237	124
+Catanzaro	3	106688	172
+Como	2	284667	108
+Florença	3	263896	146
+Gênova	9	172216	658
+Lecce	2	291994	107
+Livorno	4	309784	260
+Marsala	1	295547	37
+Messina	1	260981	35
+Milão	10	72605	519
+Módena	7	177336	462
+Nápoles	7	185930	361
+Palermo	1	292451	70
+Perúgia	1	298794	39
+Pescara	2	158366	75
+Pisa	1	325834	77
+Ravena	1	247255	56
+Roma	15	5637	970
+Salerno	1	236909	37
+Sassari	1	311204	45
+Siracusa	1	316835	53
+Tarento	1	220921	81
+Trento	1	330783	35
+Treviso	1	228351	54
+Trieste	10	41080	458
+Turim	7	231497	437
+Udine	2	292138	196
+Veneza	10	88561	587
+Verona	3	142040	151
+Agadir	2	43130	103
+Casablanca	3	6607	172
+Rabat	1	98000	59
+Settat	1	12892	54
+Chernivtsi	2	84644	120
+Kiev	7	6779	340
+Uzhhorod	1	276417	64
+Outras rádios	15	102373	610
+Bregenz	3	92557	194
+Graz	4	176203	212
+Innsbruck	5	115893	258
+Klagenfurt	6	218528	317
+Linz	5	60376	299
+Salzburgo	5	164358	260
+Viena	16	7119	898
+Outras rádios	24	132082	1243
+Algeciras	1	276026	90
+Almeria	8	239647	548
+Cádis	4	194533	308
+Córdoba	2	302135	121
+Granada	11	145541	742
+Huelva	4	257702	221
+Jaén	1	296285	88
+Linares	1	296081	86
+Málaga	5	279335	360
+Sevilha	8	54582	649
+Saragoça	16	134382	1142
+Arrecife	3	281714	236
+Gijón	2	312037	134
+Oviedo	6	261072	347
+Santander	3	162577	178
+Burgos	1	297020	71
+Leão	9	99196	600
+Salamanca	2	258866	167
+Valladolid	3	266006	247
+Albacete	1	255044	88
+Guadalajara	2	290383	149
+Toledo	3	293468	129
+Barcelona	21	12946	1365
+Mataró	2	214608	154
+Tarragona	1	308452	90
+Ceuta	3	211765	191
+Madri	18	9193	1132
+Alicante	10	170764	770
+Castelló de la Plana	1	282718	71
+Valência	11	82517	809
+Badajoz	1	304471	60
+Mérida	11	215242	844
+Corunha	18	233615	1106
+Ourense	3	285241	215
+Santiago de Compostela	3	239190	171
+Palma de Maiorca	12	154507	733
+Logroño	4	222159	266
+Las Palmas	8	228556	513
+Melilla	2	300010	151
+Cartagena	1	187047	65
+Lorca	1	176648	54
+Múrcia	6	180280	380
+Pamplona	4	230569	274
+Bilbau	5	44365	249
+San Sebastián	1	280672	112
+Vitoria-Gasteiz	10	235017	725
+Santa Cruz de Tenerife	10	177798	600
+Békéscsaba	1	174978	61
+Budapeste	15	10325	895
+Kaposvár	1	316923	32
+Kecskemét	1	329955	62
+Nyíregyháza	1	278236	60
+Pécs	2	268147	117
+Salgótarján	1	178881	69
+Szeged	2	282873	138
+Székesfehérvár	2	299902	108
+Szolnok	1	259370	47
+Tatabánya	1	142191	46
+Outras rádios	16	172874	749
+Plovdiv	1	313435	65
+Ruse	3	83716	178
+Sófia	9	11220	412
+Veliko Tarnovo	1	318047	62
+Outras rádios	11	321179	520
+Apatity	1	330079	41
+Cherepovets	1	218901	66
+Indiga	1	161949	44
+Kaluga	1	287429	38
+Kovrov	1	228310	41
+Moscou	6	11632	379
+Níjni Novgorod	1	181516	52
+Novosibirsk	1	281452	69
+São Petersburgo	2	60297	79
+Saransk	1	320794	55
+Saratov	1	297854	121
+Syktyvkar	1	328732	55
+Vologda	1	303081	35
+Angra do Heroísmo	1	312329	56
+Aveiro	3	264042	165
+Beja	2	311315	138
+Braga	5	213611	255
+Coimbra	2	301031	236
+Covilhã	3	304187	200
+Évora	2	270976	118
+Faro	1	311794	83
+Funchal	7	238496	455
+Guarda	1	297299	48
+Leiria	1	300410	66
+Lisboa	12	12011	688
+Portalegre	1	296961	59
+Portimão	1	312815	47
+Porto	8	118828	444
+Santarém	2	309231	108
+Setúbal	1	303185	73
+Vila Real	3	299182	175
+Viseu	3	182759	163
+Outras rádios	24	89148	1308
+Cork	2	129500	98
+Drogheda	2	306426	80
+Dublin	9	153005	518
+Galway	4	224706	267
+Kilkenny	1	12699	76
+Limerick	1	299780	58
+Roscommon	1	299692	88
+Waterford	2	285690	154
+Outras rádios	14	193808	725
+Gujrat	2	112797	119
+Karachi	2	12775	117
+Rawalpindi	2	67979	125
+Sargodha	1	155305	39
+Ayr	1	307748	77
+Bath	1	198635	49
+Belfast	1	317411	62
+Birmingham	16	209966	944
+Blackpool	3	258617	194
+Bradford	2	324936	102
+Brighton	6	166640	379
+Bristol	11	130436	614
+Cambridge	3	280511	161
+Cardiff	6	213093	351
+Chester	2	205701	139
+Coventry	4	163163	285
+Dover	1	291268	72
+Edimburgo	13	272514	707
+Exeter	2	292668	96
+Glasgow	4	265710	185
+Greenock	1	290335	48
+Ipswich	3	281259	154
+Kingston upon Hull	1	292624	44
+Leicester	10	159537	614
+Liverpool	9	255211	489
+Londres	17	27868	1049
+Luton	7	162755	408
+Manchester	18	128487	1013
+Middlesbrough	6	217231	300
+Newcastle upon Tyne	10	129861	575
+Norwich	4	232716	201
+Nottingham	10	226159	586
+Oxford	4	236198	247
+Peterborough	2	140549	120
+Plymouth	5	57253	275
+Reading	3	221487	164
+Scarborough	1	267662	68
+Sheffield	3	14311	182
+Southampton	2	285009	120
+Southend-on-Sea	2	112472	94
+Stoke-on-Trent	3	294218	173
+Sunderland	1	285929	46
+Swansea	2	288710	122
+Wick	1	328885	49
+Curepipe	5	284255	235
+Port Louis	3	14493	169
+Alappuzha	1	288832	70
+Amravati	1	107133	43
+Bangalore	1	122906	54
+Belgaum	1	187932	43
+Chennai	2	304868	110
+Coimbatore	1	323003	59
+Dhanbad	1	232626	90
+Gulbarga	1	72310	74
+Haora	1	251872	54
+Hindupur	6	168846	336
+Mandya	1	198423	76
+Mangalore	1	324478	51
+Mumbai	2	14662	135
+Nagpur	1	73124	53
+Pilibhit	1	290291	44
+Raipur	1	158699	50
+Rajapalayam	1	314289	55
+Tiruchirappalli	1	138575	41
+Outras rádios	22	31301	1102
+Gabès	1	94247	46
+Mahdia	1	78380	41
+Monastir	1	14797	54
+Tataouine	1	39753	56
+Tunes	2	27619	64
+Camargo	1	288902	69
+Cochabamba	8	237083	497
+La Paz	12	16583	660
+Oruro	1	314752	83
+Potosí	1	297707	52
+Tarija	1	262606	64
+Viacha	2	290532	99
+Outras rádios	24	167155	1279
+Antuérpia	7	186291	419
+Bruges	2	186931	116
+Bruxelas	19	19301	961
+Charleroi	4	311497	213
+Gante	11	91882	579
+Liège	9	79652	601
+Mons	2	194986	125
+Outras rádios	15	94293	814
+Adana	2	283011	94
+Aidim	1	244791	44
+Amasya	2	236531	104
+Ancara	5	46754	267
+Antakya	3	254786	168
+Antália	2	282527	114
+Bingöl	1	327340	55
+Bursa	2	314344	109
+Çanakkale	1	323238	43
+Edirne	1	329477	32
+Eregli	1	312171	44
+Iskenderun	1	330493	61
+Istambul	10	20262	533
+Kars	1	327131	54
+Kilis	1	313383	52
+Kirsehir	1	313332	51
+Konya	2	305243	87
+Mardin	3	271774	145
+Mersin	1	186762	42
+Rize	2	214837	88
+Samsun	2	283670	84
+Tarso	2	194901	85
+Van	3	199598	152
+Zonguldak	1	314962	45
+Outras rádios	20	305330	879
+Seiune	1	22333	41
+As-Sulaymaniyah	1	31056	108
+Bagdá	2	23494	110
+Falluja	6	60675	373
+Karbala	1	79547	60
+San Salvador	7	23604	389
+Santa Ana	2	307495	126
+Outras rádios	20	119447	1016
+Maceió	1	328835	50
+Macapá	1	295917	59
+Crato	1	323812	54
+Manaus	1	263683	56
+Bom Jesus da Lapa	2	306921	127
+Ilhéus	1	306687	45
+Salvador	1	311710	84
+Valença	1	312486	51
+Fortaleza	6	116151	288
+Sobral	1	258434	69
+Brasília	2	274303	107
+Linhares	1	316269	51
+Anápolis	2	321902	125
+Catalão	1	283467	68
+Goiânia	3	293715	161
+Inhumas	1	324620	93
+Morrinhos	1	308928	46
+Grajaú	1	292834	80
+São Luís	1	312278	51
+Timon	1	326044	37
+Rondonópolis	1	326948	64
+Campo Grande	1	214925	71
+Dourados	2	300297	113
+Belo Horizonte	10	87002	699
+Divinópolis	2	288971	122
+Guanhães	2	291459	169
+Juiz de Fora	2	294949	149
+Paracatu	1	297759	55
+Sete Lagoas	1	156350	44
+Uberaba	1	324185	44
+Uberlândia	1	270800	73
+Belém	2	306329	97
+Castanhal	1	325911	48
+Campina Grande	1	326202	74
+João Pessoa	1	328787	48
+Patos	1	294710	66
+Curitiba	4	123566	210
+Londrina	1	284933	76
+Rio Negro	1	280454	57
+São José dos Pinhais	1	298398	78
+Barreiros	1	323450	51
+Caruaru	6	263294	313
+Jaboatão dos Guararapes	1	296596	61
+Olinda	2	197406	121
+Recife	3	156170	180
+Piripiri	1	296373	51
+Teresina	4	293234	234
+Cabo Frio	1	329328	50
+Nova Friburgo	1	185867	63
+Petrópolis	1	288428	41
+Rio de Janeiro	6	38223	333
+Volta Redonda	1	322191	68
+Mossoró	1	325760	74
+Natal	3	223725	215
+Canela	1	248825	63
+Jaguarão	1	320895	44
+Novo Hamburgo	2	272107	107
+Passo Fundo	3	137056	198
+Pelotas	1	328670	62
+Porto Alegre	5	203447	278
+Rosário do Sul	2	276481	135
+Santa Cruz do Sul	1	321759	68
+Santa Maria	1	304067	64
+Porto Velho	1	238434	62
+Araranguá	1	211660	44
+Imbituba	2	281572	142
+Joinville	1	326276	53
+Araçatuba	1	258811	55
+Avaré	1	323706	62
+Bauru	4	283754	184
+Botucatu	3	307309	143
+Campinas	5	196956	295
+Garça	1	252372	60
+Itapetininga	1	330227	50
+Jaboticabal	2	322758	88
+Jundiaí	2	311950	87
+Piracicaba	1	323281	54
+Presidente Prudente	3	286945	195
+Ribeirão Preto	5	58412	310
+Santos	2	222012	147
+São Carlos	4	268905	209
+São José do Rio Preto	1	315422	41
+São José dos Campos	3	322846	157
+São Paulo	12	137823	632
+Sorocaba	2	295976	105
+Taubaté	1	324122	63
+Aracaju	2	278296	120
+Araguaína	1	318902	64
+Palmas	1	326141	61
+Cienfuegos	1	100031	45
+Havana	3	27683	185
+Beirute	4	28917	187
+Aguascalientes	15	37001	1045
+Ensenada	3	242668	208
+Mexicali	10	192215	817
+Tijuana	8	179303	564
+Cabo San Lucas	2	246657	141
+Campeche	1	173623	51
+Tapachula	2	110121	150
+Tuxtla Gutiérrez	5	269299	375
+Chihuahua	2	201054	176
+Ciudad Juárez	3	175039	180
+Cuauhtémoc	3	246233	209
+Delicias	3	292914	206
+Nuevo Casas Grandes	3	222949	180
+Ojinaga	1	314118	70
+Parral	2	104380	143
+Santa Rosalía de Camargo	1	297637	70
+Cidade do México	18	29350	1434
+Allende	1	316186	83
+Monclova	6	222425	460
+Piedras Negras	1	244835	93
+Saltillo	3	136431	195
+Torreón	8	253677	644
+Colima	1	254321	76
+Manzanillo	3	275262	264
+Gómez Palacio	1	252302	70
+Victoria de Durango	3	229232	224
+Celaya	2	207137	142
+Guanajuato	2	278106	130
+Irapuato	3	227078	205
+León	4	214258	350
+Salamanca	1	327729	70
+Acapulco	5	254397	389
+Chilpancingo de los Bravo	1	257626	76
+Ciudad Altamirano	1	282641	77
+Taxco	3	301521	210
+Pachuca de Soto	1	247049	47
+Izamal	1	316538	70
+Mérida	2	284490	177
+Autlán de Navarro	2	226926	152
+Ciudad Guzmán	5	245267	389
+Guadalajara	15	164672	1264
+La Barca	1	246442	70
+Puerto Vallarta	5	209479	487
+Toluca	5	212772	321
+Apatzingán	3	285975	209
+Ciudad Hidalgo	4	232331	295
+Coalcomán	1	327903	69
+Morelia	8	36503	498
+Uruapan	3	249375	228
+Zamora de Hidalgo	4	150279	281
+Cuernavaca	11	174189	789
+Santiago Ixcuintla	1	329720	76
+Tepic	3	256201	211
+Montemorelos	2	275692	151
+Monterrei	14	138616	1247
+Huajuapan de León	1	285184	57
+Miahuatlán	1	270873	57
+Oaxaca de Juárez	4	149970	309
+Pochutla	1	310673	70
+Salina Cruz	2	308094	124
+Tlaxiaco	1	263607	76
+Puebla	8	163579	525
+Tehuacán	2	115418	108
+Querétaro	3	308218	187
+Cancún	3	208905	203
+Chetumal	5	230182	387
+San Miguel de Cozumel	2	314629	123
+Ciudad Valles	4	203860	332
+Matehuala	2	327546	135
+Ríoverde	1	264625	72
+San Luis Potosí	9	140669	713
+Tamazunchale	2	249230	145
+Culiacán	1	142936	70
+Guasave	1	279968	76
+Los Mochis	2	231081	149
+Mazatlán	1	225072	76
+Cananea	1	320939	56
+Ciudad Obregón	1	269224	75
+Guaymas	3	231230	210
+Hermosillo	7	173674	515
+Magdalena de Kino	1	79607	45
+Nacozari de García	1	287652	78
+Navojoa	1	270229	68
+Nogales	4	144356	311
+Tenosique	1	318621	75
+Villahermosa	15	201954	1094
+Ciudad Mante	3	223475	250
+Ciudad Victoria	6	278652	503
+Heroica Matamoros	2	255700	112
+Reynosa	2	274658	146
+Tlaxcala	2	217531	144
+Coatzacoalcos	3	297975	220
+Córdoba	5	205338	363
+Orizaba	6	276840	452
+Santiago Tuxtla	3	196723	233
+Tuxpan	3	271094	188
+Veracruz	10	147603	801
+Xalapa	9	250912	681
+Fresnillo	2	232048	150
+Juan Aldama	2	142279	125
+Zacatecas	8	127562	533
+Caracas	2	136939	117
+Ciudad Guayana	1	323190	48
+Cumaná	1	287524	50
+Maracaibo	5	224441	265
+Maracay	2	252823	90
+Maturín	1	330392	53
+Mérida	1	264459	40
+San Carlos	1	304010	57
+San Fernando de Apure	3	31164	137
+Outras rádios	24	38556	1197
+Ancud	1	329889	66
+Antofagasta	2	104523	123
+Castro	1	291209	59
+Chillán	1	115720	57
+Copiapó	1	327799	53
+Curicó	1	324569	51
+La Ligua	1	197527	53
+La Serena	2	273291	119
+Loncoche	1	296167	49
+Los Ángeles	1	297814	40
+Los Lagos	1	323973	55
+Pozo Almonte	1	281521	51
+San Bernardo	1	314243	46
+San Felipe	1	156971	58
+Santiago	8	57528	404
+Talca	3	294818	131
+Temuco	1	275010	77
+Toconao	1	314188	55
+Tocopilla	1	318966	63
+Valdivia	2	224173	105
+Vallenar	2	156868	103
+Valparaíso	4	211334	188
+Victoria	2	101218	111
+Viña del Mar	1	169223	42
+Outras rádios	20	32440	1002
+Tóquio	2	33442	127
+Cuenca	1	302713	36
+Guaiaquil	1	236445	86
+Ibarra	3	136785	154
+Loja	2	325299	100
+Manta	1	228405	57
+Puyo	1	303743	81
+Quito	10	33569	580
+Sangolquí	2	213516	95
+Outras rádios	21	160652	1137
+Dubai	17	34149	1207
+Ras al-Khaimah	2	182560	124
+Sharjah	7	70855	538
+Alba Iulia	5	178562	248
+Arad	12	71637	673
+Bacau	3	165936	178
+Baia Mare	3	209320	159
+Bistrita	5	205935	406
+Botosani	7	179867	413
+Braila	3	99796	179
+Brasov	8	143658	438
+Bucareste	17	35356	1110
+Buzau	5	116439	321
+Calarasi	4	122960	234
+Cluj-Napoca	11	63667	692
+Constança	3	65212	180
+Craiova	4	155691	246
+Drobeta-Turnu Severin	2	215128	114
+Galati	1	151256	53
+Iasi	4	209108	212
+Oradea	21	74071	1169
+Piatra Neamt	3	304978	214
+Pitesti	12	143006	652
+Ploiesti	1	120463	60
+Râmnicu Vâlcea	2	180660	115
+Satu Mare	2	303337	122
+Sfântu Gheorghe	2	310571	72
+Sibiu	2	320207	118
+Slobozia	2	95139	101
+Suceava	6	271406	368
+Târgoviste	4	80253	245
+Târgu Mures	7	58037	375
+Timisoara	3	176497	151
+Vaslui	2	161993	110
+Zalau	2	153523	127
+Outras rádios	14	73177	760
+Liubliana	13	141382	658
+Maribor	4	38046	177
+Bahía Blanca	2	279846	122
+Buenos Aires	17	39809	1053
+Campana	1	266653	69
+La Plata	1	197580	66
+Mar de Ajó	2	231934	114
+Mar del Plata	2	205840	95
+Mercedes	1	320849	46
+Pergamino	1	258382	52
+Punta Alta	1	237027	56
+Veinticinco de Mayo	1	320681	68
+Resistência	1	308689	60
+Córdoba	3	98970	226
+Río Cuarto	1	298356	42
+San Francisco	2	304675	193
+Villa María	1	310396	51
+Corrientes	1	302749	68
+San-Lorenzo	1	275526	53
+Concordia	1	295584	57
+Gualeguay	1	326885	63
+Victoria	2	182922	105
+Río Colorado	1	304531	62
+Rioja	1	287574	78
+Mendoza	1	246171	62
+Posadas	2	322072	119
+Neuquén	2	148444	123
+Zapala	1	256675	61
+Bariloche	2	302503	132
+General Roca	1	193382	53
+General Güemes	1	323917	56
+Salta	1	290029	55
+San Juan	1	313259	73
+Reconquista	1	249907	41
+Rosário	10	62564	639
+San Justo	1	294175	43
+San Miguel de Tucumán	1	291937	57
+Daca	5	40862	218
+Mymensingh	1	142237	42
+Pristina	1	41762	45
+Riga	7	44009	356
+Arequipa	9	111947	525
+Cajamarca	1	292334	59
+Camaná	2	273410	129
+Chiclayo	1	310447	65
+Chosica	1	314453	38
+Chota	1	302817	44
+Cusco	1	289728	47
+Huanta	1	196654	69
+Juliaca	2	303824	119
+Lima	14	56069	788
+Mollendo	2	185519	103
+Moquegua	1	329378	41
+Nuevo Rocafuerte	1	307258	51
+Pativilca	1	303459	46
+Piura	1	193735	73
+Puno	1	279155	53
+Tacna	2	44614	99
+Outras rádios	22	53525	1057
+Bauchi	1	275197	65
+Ibadan	3	315141	168
+Lagos	3	178398	164
+Onitsha	1	294776	42
+Umuahia	2	57932	105
+Uyo	3	46574	180
+Yola	1	98907	63
+Outras rádios	23	125194	1130
+Bella Unión	1	325038	51
+Montevidéu	6	47673	322
+Paysandú	1	319843	45
+Punta del Este	2	294391	109
+Outras rádios	18	204468	870
+Karlovac	7	248888	342
+Osijek	4	72384	221
+Rijeka	1	314018	44
+Sibenik	1	280784	55
+Slavonski Brod	1	276332	42
+Split	1	288060	41
+Zadar	1	255163	48
+Zagreb	16	49129	854
+Outras rádios	19	151309	951
+Bandar Lampung	1	324878	58
+Banjarmasin	1	303116	69
+Blitar	1	246120	51
+Jacarta	8	162103	474
+Kota Ambon	1	282789	45
+Madiun	1	281413	39
+Magelang	1	249868	39
+Mojokerto	1	300161	62
+Padang	1	259322	48
+Parepare	2	262670	100
+Probolinggo	1	236635	54
+Semarang	1	50705	57
+Surabaia	4	136211	220
+Tasikmalaya	2	188218	136
+Yogyakarta	2	268029	118
+Outras rádios	17	114462	956
+Diekirch	12	97386	614
+Grevenmacher	1	171534	46
+Luxemburgo	5	50762	255
+Elbasan	7	313563	455
+Pogradec	1	317333	36
+Tirana	4	51017	228
+Conacri	1	319929	64
+Kankan	2	51245	97
+Acra	1	194841	60
+Berekum	1	317772	52
+Cabo Corso	1	88509	52
+Koforidua	1	259033	46
+Kumasi	4	52709	228
+Nkawkaw	1	259586	150
+Sekondi-Takoradi	3	269674	164
+Outras rádios	17	107232	860
+Aarau	3	180775	223
+Berna	5	113993	251
+Biel	1	298688	58
+Chur	1	229069	42
+Frauenfeld	7	178950	353
+Friburgo	2	321038	141
+Genebra	2	241141	110
+Lausanne	5	234721	296
+Lucerna	2	258503	114
+Neuchâtel	2	318799	103
+Schaffhausen	1	204277	69
+Sion	5	216086	317
+Solothurn	1	241077	64
+St. Gallen	1	106618	70
+Stans	1	276374	43
+Zug	5	52937	263
+Zurique	1	101329	70
+Outras rádios	21	121604	1001
+Cahul	1	263739	55
+Chisinau	5	53200	222
+Ceské Budejovice	2	53422	103
+Hradec Králové	1	230116	66
+Jihlava	2	131498	112
+Liberec	6	144667	425
+Olomouc	2	322315	75
+Ostrava	1	190269	42
+Outras rádios	17	64359	853
+Johor Bahru	1	55374	44
+Kuala Lipis	7	238063	371
+Kuala Lumpur	1	156124	46
+Estocolmo	7	56857	396
+Helsingborg	1	298746	48
+Karlskrona	1	220866	55
+Malmö	1	118789	39
+Trollhättan	1	249948	38
+Västerås	1	252781	42
+Outras rádios	18	169265	857
+Mônaco	6	58722	332
+Riad	8	59054	381
+Aqtöbe	1	61048	36
+Cartago	1	266722	41
+San José	5	61084	361
+Agrinio	1	309179	52
+Atenas	12	61445	731
+Cavala	1	319888	41
+Chania	2	285582	108
+Corfu	1	280839	44
+Hermópolis	1	325614	70
+Lamía	1	241642	93
+Lárissa	4	183027	157
+Pátras	2	268264	128
+Pireu	1	325684	42
+Polígiros	1	330445	48
+Outras rádios	15	124367	827
+Lomé	1	329509	46
+Sotouboua	7	62176	388
+Phnom Penh	5	63384	283
+Siem Reap	1	218845	56
+Dakar	1	107176	56
+Diourbel	1	318291	70
+Outras rádios	21	68264	1230
+Arauca	1	319073	49
+Barranquilla	1	320749	45
+Bello	1	316608	43
+Bogotá	10	100665	553
+Bucaramanga	2	313136	123
+Cáli	16	78541	1006
+Cartagena das Índias	3	291027	182
+Chiquinquirá	2	175261	115
+El Carmen de Bolívar	1	289775	89
+Garzón	2	198499	136
+Girardot	1	309075	104
+Ibagué	2	283105	132
+Ipiales	2	123776	140
+Manizales	1	260901	80
+Medellín	6	223129	346
+Mocoa	1	312602	76
+Montería	2	124273	94
+Neiva	2	190126	143
+Ocaña	1	298642	46
+Pamplona	1	253628	49
+Pasto	2	73937	134
+Pereira	2	289608	120
+Popayán	1	287467	57
+Puerto Carreño	1	329251	77
+Sabanalarga	1	252983	56
+Tuluá	5	243863	250
+Tunja	1	318109	49
+Villavicêncio	1	270930	46
+Outras rádios	8	117845	434
+Kingston	8	83326	390
+Mandeville	1	187891	41
+Port Antonio	1	180998	38
+Spanish Town	1	197646	43
+Outras rádios	20	77322	1058
+Pyongyang	1	78502	39
+Estelí	1	168434	52
+León	1	328934	57
+Matagalpa	3	318465	156
+Outras rádios	20	85396	1032
+Aalborg	3	145350	191
+Aarhus	4	116760	171
+Copenhague	17	152260	745
+Esbjerg	4	114244	218
+Frederikshavn	2	287730	71
+Odense	3	127452	110
+Roskilde	1	315463	45
+Svendborg	1	303002	37
+Vejle	2	273849	99
+Viborg	7	211038	296
+Outras rádios	16	87701	808
+Nouméa	1	95107	32
+Mascate	4	95240	200
+Nairóbi	2	186804	127
+Thika	1	330120	107
+Outras rádios	20	95440	933
+Banja Luka	1	97329	57
+Mostar	1	294664	46
+Prijedor	1	290084	43
+Sarajevo	7	181036	361
+Tuzla	6	245656	261
+Zenica	4	242349	189
+Outras rádios	16	315508	678
+Dodoma	1	99975	56
+Geita	1	318391	74
+Mbeya	1	317070	59
+Mwanza	1	225220	55
+Ngara	1	307218	40
+Zanzibar	1	326749	81
+Outras rádios	1	153650	45
+Juticalpa	3	325138	161
+Tegucigalpa	4	282009	166
+Outras rádios	10	100076	546
+Adelaide	2	272214	90
+Camberra	2	322390	135
+Carnarvon	1	323062	51
+Cowra	1	329148	49
+Katoomba	1	330554	51
+Launceston	1	299838	64
+Lismore	1	309339	41
+Melbourne	5	217675	339
+Melton	1	318158	51
+Seymour	1	282834	39
+Sydney	3	252566	215
+Townsville	1	224358	83
+Outras rádios	21	102983	1134
+Bridgetown	5	104117	263
+Auckland	4	259417	169
+Christchurch	2	317898	149
+Dunedin	1	296216	69
+Hamilton	1	176415	82
+New Plymouth	1	305192	51
+Paraparaumu	9	104646	416
+Taupo	1	203200	49
+Wellington	1	286573	38
+Adis Abeba	6	105958	289
+Jerusalém	1	106481	68
+Outras rádios	16	189288	838
+Georgetown	1	106549	69
+New Amsterdam	1	307452	43
+Kaunas	6	108092	274
+Vilnius	2	256736	91
+Limassol	1	136749	36
+Nicósia	12	109552	569
+Bergen	1	253579	49
+Hamar	1	256827	40
+Hammerfest	1	251652	43
+Haugesund	1	259282	40
+Kristiansand	1	292521	42
+Leikanger	1	285844	85
+Lillehammer	7	171580	288
+Moss	1	156061	63
+Oslo	6	113450	388
+Outras rádios	22	110827	1120
+Kigali	5	112566	231
+Port of Spain	1	190514	61
+San Fernando	1	113838	36
+Gaza	1	113945	48
+Oranjestad	4	115526	194
+Belgrado	13	135524	687
+Cacak	4	270586	214
+Kragujevac	16	188354	934
+Nis	6	155344	347
+Novi Sad	14	116931	800
+Subotica	2	295641	101
+Changsha	1	327852	51
+Chaozhou	2	117731	114
+Ningbo	1	204346	53
+Pequim	3	327395	151
+Taiyuan	1	236853	56
+Xangai	1	228208	102
+Yantai	2	247096	101
+Outras rádios	11	220301	565
+Bratislava	6	123916	357
+Kosice	1	298476	56
+Trnava	1	248797	28
+Anuradhapura	1	320995	43
+Batticaloa	1	295870	47
+Colombo	3	128095	128
+Kandy	1	285129	55
+Trincomalee	1	329419	58
+Bangcoc	1	128223	54
+Buri Ram	1	330675	50
+Chiang Mai	1	293597	49
+Hat Yai	1	327279	61
+Pattani	1	255132	31
+Phuket	1	283985	58
+Outras rádios	14	183184	685
+Cidade do Cabo	1	308405	47
+Colesberg	2	287929	131
+De Aar	1	325509	55
+Graaff-Reinet	1	256073	68
+Joanesburgo	4	297091	208
+Kimberley	3	253249	210
+Klerksdorp	1	128417	70
+Port Shepstone	1	317282	51
+Porto Elizabeth	1	322679	79
+Pretória	2	270126	103
+Uitenhage	2	155937	124
+Cidade da Guatemala	5	129598	263
+Cobán	10	225531	496
+Papeete	1	131050	39
+Al-Ubayyid	2	136626	123
+Nassau	1	140505	44
+Abidjan	1	178810	71
+Divo	1	145092	56
+Hämeenlinna	1	324529	40
+Helsinque	1	230073	43
+Jyväskylä	4	269895	231
+Oulu	1	221651	44
+Tampere	3	145232	118
+Antananarivo	7	146803	423
+Outras rádios	23	148686	1284
+Parakou	9	150680	576
+Cidade de Batangas	3	160229	119
+Cidade Quezon	2	237580	93
+Manila	2	237921	142
+Outras rádios	13	247983	814
+Gbarnga	6	160348	304
+Sagaing	2	163448	131
+Hrodna	1	164618	54
+Arua	1	294112	63
+Kalangala	1	325564	50
+Lira	1	168486	50
+Tororo	1	316955	55
+Outras rádios	23	195435	1055
+Gorom-Gorom	1	327012	41
+Ouagadougou	1	169182	41
+Al-Qamishli	1	171868	55
+Alepo	1	201230	39
+Hong Kong	1	175219	42
+Reykjavík	2	175376	80
+Zarafshan	1	176165	38
+Castries	5	181626	236
+Singapura	3	183938	243
+Saint George's	5	184181	252
+Baku	4	196490	164
+Yevlakh	9	187112	444
+Basseterre	1	187556	57
+Cheongju	1	292563	61
+Daegu	1	299134	48
+Seul	2	190311	94
+Suwon	1	258086	38
+Tórshavn	2	190405	68
+Birganj	1	323113	77
+Catmandu	1	190473	41
+Pokhara	6	212450	322
+Al Jahra	4	193435	245
+Mindelo	1	312678	74
+Praia	3	195259	176
+Pärnu	1	218967	47
+Tallinn	2	197689	86
+Tartu	1	258124	45
+Moroni	2	198684	109
+Artaxata	1	200933	61
+Erevan	4	201269	204
+Paramaribo	1	204192	85
+Samaná	1	283361	51
+Santa Cruz de Barahona	1	312445	41
+Outras rádios	6	207279	268
+Chitré	1	266577	76
+Outras rádios	17	207547	902
+Roseau	7	213866	325
+Port Vila	2	214762	75
+Gonaïves	1	313500	63
+Porto Príncipe	4	274410	248
+Porto-da-Paz	1	243512	64
+Outras rádios	15	216403	766
+Podgorica	5	223940	233
+Mansa Konko	1	231440	57
+Victoria	1	242120	52
+Skopje	3	242172	177
+Owando	3	257416	210
+Gaborone	1	258031	55
+Suva	3	262158	155
+Kutaisi	4	266404	173
+Windhoek	2	267249	98
+Bafia	1	282482	45
+Apia	1	283412	55
+Cuíto	1	283620	50
+Luanda	1	322259	56
+Cabul	1	292101	37
+Stanley	1	293646	69
+Maçuá	1	302324	58
+Belmopan	2	302382	121
+Vaduz	1	316888	35
+Kingstown	1	317010	60
+Port Moresby	1	318696	43
+Maputo	1	319122	51
+Matola	1	319627	53
+Teyateyaneng	1	321827	75
+Valeta	5	324229	249
+Famagusta	1	325726	34
+Gibraltar	1	327053	78
+Nuku'alofa	2	327185	94
+San Marino	2	329555	98

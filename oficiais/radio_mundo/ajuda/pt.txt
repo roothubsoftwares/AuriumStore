@@ -1,0 +1,18 @@
+Rádios ao vivo do mundo todo, pela internet. Precisa de Wi-Fi.
+
+ESCOLHER
+Escolha o país, a cidade e então a rádio, com as setas e Enter. Nos países com muitas cidades, como o Brasil, escolha antes o estado. Esc volta uma lista.
+Nas listas de países, estados e cidades, digite o começo do nome para ir direto. "Outras rádios", no fim de um país, reúne as que não informam a cidade.
+
+OUVIR
+Enter na rádio liga. Enter de novo, ou T, abre a tela grande, com o nome da música quando a rádio informa.
+Espaço: parar e voltar a tocar. - e =: volume.
+F: guardar nas favoritas, ou tirar. Elas ficam no alto da lista de países.
+
+USAR OUTROS APPS OUVINDO
+Minimize com Opt + ponto: a rádio continua. Fechar o app para a música. Se um app precisar de muita memória, a rádio para e volta sozinha quando ele fechar.
+
+NÃO TOCOU?
+As rádios são de outras pessoas e às vezes saem do ar. Tente outra. Se a música falhar, chegue mais perto do roteador.
+
+Rádios: Radio Browser (radio-browser.info). Cidades: Natural Earth. Os dois são de domínio público.

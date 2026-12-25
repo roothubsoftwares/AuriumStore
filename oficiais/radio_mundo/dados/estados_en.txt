@@ -1,0 +1,178 @@
+Alabama	9	0	194
+Alaska	7	194	146
+Arizona	6	340	126
+Arkansas	5	466	125
+California	24	591	542
+Colorado	6	1133	154
+Connecticut	3	1287	66
+Delaware	2	1353	55
+Florida	21	1408	492
+Georgia	8	1900	182
+Hawaii	3	2082	60
+Idaho	2	2142	53
+Illinois	12	2195	258
+Indiana	7	2453	159
+Iowa	3	2612	78
+Kansas	3	2690	62
+Kentucky	6	2752	134
+Louisiana	6	2886	136
+Maine	5	3022	120
+Maryland	3	3142	82
+Massachusetts	4	3224	105
+Michigan	11	3329	242
+Minnesota	5	3571	111
+Mississippi	4	3682	85
+Missouri	8	3767	228
+Montana	5	3995	100
+Nebraska	4	4095	96
+Nevada	3	4191	66
+New Hampshire	2	4257	46
+New Jersey	2	4303	47
+New Mexico	2	4350	47
+New York	5	4397	111
+North Carolina	8	4508	216
+Ohio	7	4724	154
+Oklahoma	4	4878	83
+Oregon	7	4961	154
+Pennsylvania	9	5115	206
+Rhode Island	1	5321	25
+South Carolina	6	5346	171
+South Dakota	2	5517	47
+Tennessee	6	5564	143
+Texas	20	5707	422
+Utah	4	6129	82
+Vermont	2	6211	58
+Virginia	8	6269	194
+Washington	7	6463	147
+West Virginia	5	6610	132
+Wisconsin	9	6742	198
+Wyoming	1	6940	20
+Other stations	24	14851	1466	R
+Alberta	3	6960	68
+British Columbia	5	7028	115
+Manitoba	3	7143	60
+New Brunswick	5	7203	115
+Newfoundland and Labrador	1	7318	24
+Northwest Territories	2	7342	44
+Nova Scotia	7	7386	150
+Nunavut	1	7536	22
+Ontario	16	7558	389
+Prince Edward Island	1	7947	27
+Quebec	12	7974	289
+Saskatchewan	1	8263	20
+Yukon	2	8283	47
+Other stations	22	81007	1151	R
+Baden-Württemberg	6	9358	141
+Bavaria	7	9499	152
+Berlin	1	9651	19
+Brandenburg	2	9670	40
+Free Hanseatic Bremen	2	9710	43
+Hamburg	1	9753	22
+Hesse	4	9775	85
+Lower Saxony	6	9860	131
+Mecklenburg-Western Pomerania	1	9991	22
+North Rhine-Westphalia	9	10013	195
+Rhineland-Palatinate	2	10208	40
+Saarland	1	10248	25
+Saxony	3	10273	63
+Saxony-Anhalt	1	10336	24
+Schleswig-Holstein	2	10360	44
+Thuringia	3	10404	55
+Other stations	21	51342	1367	R
+Andalusia	10	12282	207
+Aragon	1	12489	24
+Arrecife	1	12513	22
+Asturias	2	12535	40
+Balearic Islands	1	12575	32
+Basque Country	3	12607	86
+Cantabria	1	12693	23
+Castile and León	4	12716	84
+Castilla-La Mancha	3	12800	66
+Catalonia	3	12866	67
+Ceuta	1	12933	19
+Community of Madrid	1	12952	20
+Extremadura	2	12972	42
+Galicia	3	13014	82
+La Rioja	1	13096	22
+Las Palmas de Gran Canaria	1	13118	40
+Melilla	1	13158	21
+Murcia	3	13179	60
+Navarre	1	13239	22
+Santa Cruz de Tenerife	1	13261	37
+Valencian Community	3	13298	79
+Other stations	24	66257	1722	R
+Alagoas	1	17223	20
+Amapá	1	17243	20
+Amazonas	2	17263	37
+Bahia	4	17300	93
+Ceará	2	17393	42
+Distrito Federal	1	17435	23
+Espírito Santo	1	17458	21
+Goiás	5	17479	108
+Maranhão	3	17587	61
+Mato Grosso	1	17648	26
+Mato Grosso do Sul	2	17674	47
+Minas Gerais	8	17721	192
+Pará	2	17913	41
+Paraíba	3	17954	70
+Paraná	4	18024	100
+Pernambuco	5	18124	120
+Piauí	2	18244	43
+Rio de Janeiro	5	18287	125
+Rio Grande do Norte	2	18412	40
+Rio Grande do Sul	9	18452	222
+Rondônia	1	18674	24
+Santa Catarina	3	18698	67
+São Paulo	19	18765	462
+Sergipe	1	19227	21
+Tocantins	2	19248	42
+Other stations	24	25146	1300	R
+Aguascalientes	1	19351	34
+Baja California	3	19385	66
+Baja California Sur	1	19451	28
+Campeche	1	19479	21
+Chiapas	2	19500	54
+Chihuahua	8	19554	226
+Coahuila	5	19780	113
+Colima	2	19893	43
+Durango	2	19936	48
+Guanajuato	5	19984	130
+Guerrero	4	20114	107
+Hidalgo	1	20221	20
+Jalisco	5	20241	137
+México	1	20378	20
+Mexico City	1	20398	26
+Michoacán	6	20424	158
+Morelos	1	20582	25
+Nayarit	2	20607	50
+Nuevo León	2	20657	51
+Oaxaca	6	20708	181
+Puebla	2	20889	48
+Querétaro	1	20937	36
+Quintana Roo	3	20973	77
+San Luis Potosí	5	21050	127
+Sinaloa	4	21177	90
+Sonora	8	21267	194
+Tabasco	2	21461	50
+Tamaulipas	4	21511	99
+Tlaxcala	1	21610	22
+Veracruz	7	21632	162
+Yucatán	2	21794	40
+Zacatecas	3	21834	71
+Other stations	21	90876	1006	R
+Buenos Aires	10	23759	235
+Chaco	1	23994	24
+Córdoba	4	24018	97
+Corrientes	2	24115	47
+Entre Ríos	3	24162	66
+La Pampa	1	24228	26
+La Rioja	1	24254	21
+Mendoza	1	24275	20
+Misiones	1	24295	21
+Neuquén	2	24316	41
+Río Negro	2	24357	48
+Salta	2	24405	46
+San Juan	1	24451	21
+Santa Fe	3	24472	67
+Tucumán	1	24539	35
+Other stations	24	157282	1084	R

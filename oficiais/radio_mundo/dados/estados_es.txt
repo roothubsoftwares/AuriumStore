@@ -1,0 +1,179 @@
+Alabama	9	0	194
+Alaska	7	194	146
+Arizona	6	340	126
+Arkansas	5	466	125
+California	24	591	547
+Carolina del Norte	8	1138	216
+Carolina del Sur	6	1354	171
+Colorado	6	1525	154
+Connecticut	3	1679	66
+Dakota del Sur	2	1745	47
+Delaware	2	1792	55
+Florida	21	1847	495
+Georgia	8	2342	182
+Hawái	3	2524	60
+Idaho	2	2584	53
+Illinois	12	2637	258
+Indiana	7	2895	160
+Iowa	3	3055	78
+Kansas	3	3133	62
+Kentucky	6	3195	134
+Luisiana	6	3329	138
+Maine	5	3467	120
+Maryland	3	3587	82
+Massachusetts	4	3669	105
+Míchigan	11	3774	242
+Minnesota	5	4016	111
+Misisipi	4	4127	85
+Misuri	8	4212	227
+Montana	5	4439	100
+Nebraska	4	4539	96
+Nevada	3	4635	66
+Nueva Jersey	2	4701	47
+Nueva York	5	4748	108
+Nuevo Hampshire	2	4856	46
+Nuevo México	2	4902	47
+Ohio	7	4949	154
+Oklahoma	4	5103	83
+Oregón	7	5186	154
+Pensilvania	9	5340	204
+Rhode Island	1	5544	25
+Tennessee	6	5569	143
+Texas	20	5712	423
+Utah	4	6135	82
+Vermont	2	6217	58
+Virginia	8	6275	194
+Virginia Occidental	5	6469	132
+Washington	6	6601	122
+Washington D. C.	1	6723	31
+Wisconsin	9	6754	198
+Wyoming	1	6952	20
+Otras radios	24	14851	1466	R
+Alberta	3	6972	68
+Columbia Británica	5	7040	115
+Isla del Príncipe Eduardo	1	7155	27
+Manitoba	3	7182	60
+Nueva Escocia	7	7242	150
+Nuevo Brunswick	5	7392	115
+Nunavut	1	7507	22
+Ontario	16	7529	364
+Quebec	12	7893	284
+Saskatchewan	1	8177	20
+Terranova y Labrador	1	8197	35
+Territorios del Noroeste	2	8232	44
+Yukón	2	8276	47
+Otras radios	22	81007	1151	R
+Baden-Wurtemberg	6	9345	142
+Baja Sajonia	6	9487	130
+Baviera	7	9617	155
+Berlín	1	9772	20
+Brandeburgo	2	9792	40
+Bremen	2	9832	43
+Hamburgo	1	9875	23
+Hesse	4	9898	86
+Mecklemburgo-Pomerania Occidental	1	9984	22
+Renania del Norte-Westfalia	9	10006	196
+Renania-Palatinado	2	10202	44
+Sajonia	3	10246	62
+Sajonia-Anhalt	1	10308	25
+Sarre	1	10333	23
+Schleswig-Holstein	2	10356	45
+Turingia	3	10401	56
+Otras radios	21	51342	1367	R
+Andalucía	10	12277	207
+Aragón	1	12484	24
+Arrecife	1	12508	22
+Asturias	2	12530	40
+Cantabria	1	12570	23
+Castilla y León	4	12593	84
+Castilla-La Mancha	3	12677	66
+Cataluña	3	12743	67
+Ceuta	1	12810	19
+Comunidad Valenciana	3	12829	80
+Extremadura	2	12909	42
+Galicia	3	12951	82
+Islas Baleares	1	13033	32
+La Rioja	1	13065	22
+Las Palmas de Gran Canaria	1	13087	40
+Madrid	1	13127	20
+Melilla	1	13147	21
+Murcia	3	13168	60
+Navarra	1	13228	22
+País Vasco	3	13250	69
+Santa Cruz de Tenerife	1	13319	37
+Otras radios	24	66257	1722	R
+Alagoas	1	17202	20
+Amapá	1	17222	20
+Amazonas	2	17242	37
+Bahía	4	17279	103
+Ceará	2	17382	42
+Distrito Federal	1	17424	22
+Espírito Santo	1	17446	21
+Goiás	5	17467	108
+Maranhão	3	17575	61
+Mato Grosso	1	17636	26
+Mato Grosso do Sul	2	17662	47
+Minas Gerais	8	17709	192
+Pará	2	17901	41
+Paraíba	3	17942	70
+Paraná	4	18012	101
+Pernambuco	5	18113	120
+Piauí	2	18233	43
+Río de Janeiro	5	18276	127
+Río Grande del Norte	2	18403	40
+Río Grande del Sur	9	18443	222
+Rondônia	1	18665	24
+Santa Catarina	3	18689	67
+São Paulo	19	18756	462
+Sergipe	1	19218	21
+Tocantins	2	19239	42
+Otras radios	24	25146	1300	R
+Aguascalientes	1	19345	29
+Baja California	3	19374	66
+Baja California Sur	1	19440	28
+Campeche	1	19468	38
+Chiapas	2	19506	54
+Chihuahua	8	19560	234
+Ciudad de México	1	19794	32
+Coahuila de Zaragoza	5	19826	113
+Colima	2	19939	43
+Durango	2	19982	60
+Guanajuato	5	20042	121
+Guerrero	4	20163	132
+Hidalgo	1	20295	28
+Jalisco	5	20323	137
+México	1	20460	29
+Michoacán	6	20489	189
+Morelos	1	20678	25
+Nayarit	2	20703	50
+Nuevo León	2	20753	51
+Oaxaca	6	20804	181
+Puebla	2	20985	55
+Querétaro	1	21040	36
+Quintana Roo	3	21076	78
+San Luis Potosí	5	21154	128
+Sinaloa	4	21282	95
+Sonora	8	21377	215
+Tabasco	2	21592	50
+Tamaulipas	4	21642	107
+Tlaxcala	1	21749	35
+Veracruz	7	21784	185
+Yucatán	2	21969	40
+Zacatecas	3	22009	71
+Otras radios	21	90876	1006	R
+Buenos Aires	10	23933	235
+Chaco	1	24168	24
+Córdoba	4	24192	97
+Corrientes	2	24289	47
+Entre Ríos	3	24336	66
+La Pampa	1	24402	26
+La Rioja	1	24428	21
+Mendoza	1	24449	20
+Misiones	1	24469	21
+Neuquén	2	24490	41
+Río Negro	2	24531	62
+Salta	2	24593	46
+San Juan	1	24639	21
+Santa Fe	3	24660	67
+Tucumán	1	24727	35
+Otras radios	24	157282	1084	R

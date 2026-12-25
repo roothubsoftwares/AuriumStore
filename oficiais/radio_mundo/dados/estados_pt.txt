@@ -1,0 +1,178 @@
+Alabama	9	0	194
+Alasca	7	194	146
+Arizona	6	340	126
+Arkansas	5	466	125
+Califórnia	24	591	546
+Carolina do Norte	8	1137	216
+Carolina do Sul	6	1353	155
+Colorado	6	1508	154
+Connecticut	3	1662	66
+Dakota do Sul	2	1728	47
+Delaware	2	1775	55
+Flórida	21	1830	494
+Geórgia	8	2324	182
+Havaí	3	2506	60
+Idaho	2	2566	53
+Illinois	12	2619	258
+Indiana	7	2877	160
+Iowa	3	3037	78
+Kansas	3	3115	62
+Kentucky	6	3177	134
+Luisiana	6	3311	137
+Maine	5	3448	120
+Maryland	3	3568	82
+Massachusetts	4	3650	105
+Michigan	11	3755	242
+Minnesota	5	3997	111
+Mississippi	4	4108	85
+Missouri	8	4193	217
+Montana	5	4410	100
+Nebraska	4	4510	96
+Nevada	3	4606	66
+Nova Hampshire	2	4672	46
+Nova Jersey	2	4718	47
+Nova York	5	4765	107
+Novo México	2	4872	48
+Ohio	7	4920	154
+Oklahoma	4	5074	83
+Oregon	7	5157	154
+Pensilvânia	9	5311	205
+Rhode Island	1	5516	25
+Tennessee	6	5541	143
+Texas	20	5684	422
+Utah	4	6106	82
+Vermont	2	6188	58
+Virgínia	8	6246	194
+Virgínia Ocidental	5	6440	132
+Washington	7	6572	147
+Wisconsin	9	6719	198
+Wyoming	1	6917	20
+Outras rádios	24	14851	1466	R
+Alberta	3	6937	68
+Colúmbia Britânica	5	7005	115
+Ilha do Príncipe Eduardo	1	7120	27
+Manitoba	3	7147	60
+Nova Escócia	7	7207	151
+Novo Brunswick	5	7358	115
+Nunavut	1	7473	22
+Ontário	16	7495	364
+Quebec	12	7859	284
+Saskatchewan	1	8143	20
+Terra Nova e Labrador	1	8163	24
+Territórios do Noroeste	2	8187	44
+Yukon	2	8231	47
+Outras rádios	22	81007	1151	R
+Baden-Württemberg	6	9303	141
+Baixa Saxônia	6	9444	135
+Baviera	7	9579	153
+Berlim	1	9732	19
+Brandemburgo	2	9751	40
+Bremen	2	9791	43
+Hamburgo	1	9834	23
+Hesse	4	9857	85
+Mecklemburgo-Pomerânia Ocidental	1	9942	22
+Renânia do Norte-Vestfália	9	9964	196
+Renânia-Palatinado	2	10160	40
+Sarre	1	10200	25
+Saxônia	3	10225	63
+Saxônia-Anhalt	1	10288	24
+Schleswig-Holstein	2	10312	44
+Turíngia	3	10356	55
+Outras rádios	21	51342	1367	R
+Andaluzia	10	12240	206
+Aragão	1	12446	25
+Arrecife	1	12471	22
+Astúrias	2	12493	40
+Cantábria	1	12533	23
+Castela e Leão	4	12556	84
+Castela-Mancha	3	12640	66
+Catalunha	3	12706	67
+Ceuta	1	12773	19
+Comunidade de Madrid	1	12792	19
+Comunidade Valenciana	3	12811	80
+Extremadura	2	12891	42
+Galícia	3	12933	80
+Ilhas Baleares	1	13013	31
+La Rioja	1	13044	22
+Las Palmas	1	13066	24
+Melilla	1	13090	21
+Múrcia	3	13111	61
+Navarra	1	13172	22
+País Basco	3	13194	77
+Santa Cruz de Tenerife	1	13271	37
+Outras rádios	24	66257	1722	R
+Alagoas	1	17169	20
+Amapá	1	17189	20
+Amazonas	2	17209	37
+Bahia	4	17246	93
+Ceará	2	17339	42
+Distrito Federal	1	17381	23
+Espírito Santo	1	17404	21
+Goiás	5	17425	108
+Maranhão	3	17533	61
+Mato Grosso	1	17594	26
+Mato Grosso do Sul	2	17620	47
+Minas Gerais	8	17667	192
+Pará	2	17859	41
+Paraíba	3	17900	70
+Paraná	4	17970	100
+Pernambuco	5	18070	120
+Piauí	2	18190	43
+Rio de Janeiro	5	18233	125
+Rio Grande do Norte	2	18358	40
+Rio Grande do Sul	9	18398	222
+Rondônia	1	18620	24
+Santa Catarina	3	18644	67
+São Paulo	19	18711	462
+Sergipe	1	19173	21
+Tocantins	2	19194	42
+Outras rádios	24	25146	1300	R
+Aguascalientes	1	19298	29
+Baja California	3	19327	66
+Baja California Sur	1	19393	28
+Campeche	1	19421	21
+Chiapas	2	19442	54
+Chihuahua	8	19496	209
+Cidade do México	1	19705	32
+Coahuila de Zaragoza	5	19737	113
+Colima	2	19850	43
+Durango	2	19893	60
+Guanajuato	5	19953	107
+Guerrero	4	20060	109
+Hidalgo	1	20169	28
+Iucatã	2	20197	40
+Jalisco	5	20237	137
+México	1	20374	20
+Michoacán	6	20394	148
+Morelos	1	20542	25
+Nayarit	2	20567	50
+Nuevo León	2	20617	51
+Oaxaca	6	20668	153
+Puebla	2	20821	43
+Querétaro	1	20864	24
+Quintana Roo	3	20888	78
+San Luis Potosí	5	20966	128
+Sinaloa	4	21094	88
+Sonora	8	21182	195
+Tabasco	2	21377	50
+Tamaulipas	4	21427	107
+Tlaxcala	1	21534	22
+Veracruz	7	21556	162
+Zacatecas	3	21718	71
+Outras rádios	21	90876	1006	R
+Buenos Aires	10	23646	244
+Chaco	1	23890	25
+Córdoba	4	23915	97
+Corrientes	2	24012	47
+Entre Ríos	3	24059	66
+La Pampa	1	24125	26
+La Rioja	1	24151	18
+Mendoza	1	24169	20
+Misiones	1	24189	21
+Neuquén	2	24210	41
+Río Negro	2	24251	48
+Salta	2	24299	46
+San Juan	1	24345	21
+Santa Fé	3	24366	68
+Tucumán	1	24434	35
+Outras rádios	24	157282	1084	R

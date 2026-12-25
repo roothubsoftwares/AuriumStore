@@ -2,7 +2,7 @@
 
 A loja de apps do [**Aurium OS**](https://github.com/roothubsoftwares/Aurium), o sistema operacional para o M5Stack Cardputer. Ela já vem no aparelho: você escolhe um app, ele baixa pelo Wi-Fi e abre numa janela, sem apagar o que já está lá.
 
-Todos os apps são gratuitos, funcionam sem internet depois de instalados e têm o código aberto aqui.
+Todos os apps são gratuitos, funcionam sem internet depois de instalados (menos o Rádio Mundo, que toca rádios ao vivo) e têm o código aberto aqui.
 
 > **Fase de testes.** O Aurium OS ainda não tem uma versão pronta para baixar, e os pacotes são assinados com uma chave de teste. Os apps são testados no Cardputer clássico; no Cardputer-Adv, ainda não.
 
@@ -11,6 +11,7 @@ Todos os apps são gratuitos, funcionam sem internet depois de instalados e têm
 | | App | O que faz |
 |:---:|---|---|
 | <img src="oficiais/controle_remoto/loja/1.png" width="240" alt="Controle remoto"> | **Controle remoto** | Controla TV, ar-condicionado, ventilador, box, DVD e projetor pelo infravermelho. Traz os códigos de centenas de marcas. Precisa de um cartão SD |
+| <img src="oficiais/radio_mundo/loja/1.png" width="240" alt="Rádio Mundo"> | **Rádio Mundo** | Mais de 5.600 rádios ao vivo de 160 países, por país, estado e cidade. Continua tocando com outros apps abertos. Precisa de Wi-Fi e do Aurium 0.0.14 |
 | <img src="oficiais/raptor/loja/2.png" width="240" alt="Raptor"> | **Raptor** | Suba o rio com um caça, atire e não fique sem combustível |
 | <img src="oficiais/formula_gt/loja/2.png" width="240" alt="Fórmula GT"> | **Fórmula GT** | Ultrapasse todos antes de o tempo acabar, com sol, neve, noite e neblina |
 | <img src="oficiais/encaixe/loja/2.png" width="240" alt="Encaixe"> | **Encaixe** | Gire as peças de vidro e complete as linhas |
